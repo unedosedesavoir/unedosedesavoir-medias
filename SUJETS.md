@@ -9,6 +9,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Les loutres de mer dorment main dans la main pour ne pas dériver~~ (programmé le 2026-11-23)
 - ~~Les éléphants « entendent » avec leurs pieds (vibrations du sol, infrasons)~~ (programmé le 2026-12-07)
 - ~~Le bambou, champion de la croissance (près d'un mètre par jour pour certaines espèces)~~ (programmé le 2026-11-30)
+- ~~Les flamants roses naissent gris (couleur venue de l'alimentation)~~ (programmé le 2026-12-14)
 
 ## Mardi · Histoire insolite
 - ~~La tour Eiffel devait être démontée, sauvée par la radio~~ (programmé le 2026-12-01)
@@ -16,6 +17,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~La guerre la plus courte de l'histoire (Royaume-Uni contre Zanzibar, 1896)~~ (programmé le 2026-11-03)
 - ~~Napoléon n'était pas petit (environ 1,68 m, dans la moyenne de son époque)~~ (programmé le 2026-12-08)
 - ~~Le vol de la Joconde en 1911, qui l'a rendue mondialement célèbre~~ (programmé le 2026-11-24)
+- ~~Le London Bridge vendu en 1968 et remonté en Arizona~~ (programmé le 2026-12-15)
 
 ## Mercredi · Corps humain
 - ~~Un bébé a près de 300 os, l'adulte 206~~ (brouillon le 2026-12-02)
@@ -23,6 +25,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le cerveau : environ 2 % du poids du corps, près de 20 % de son énergie~~ (programmé le 2026-11-04)
 - ~~Même les vrais jumeaux ont des empreintes digitales différentes~~ (programmé le 2026-11-25)
 - ~~Pourquoi a-t-on la chair de poule ?~~ (brouillon le 2026-12-09)
+- ~~Le cœur bat environ 100 000 fois par jour~~ (programmé le 2026-12-16)
 
 ## Jeudi · Sciences et espace
 - ~~La Lune s'éloigne de 3,8 cm par an~~ (brouillon le 2026-12-03)
@@ -30,6 +33,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le Soleil que vous voyez a environ 8 minutes de retard~~ (programmé le 2026-11-19)
 - ~~Plus d'arbres sur Terre que d'étoiles dans la Voie lactée~~ (brouillon le 2026-12-10)
 - ~~Pourquoi le ciel est-il bleu ?~~ (programmé le 2026-11-26)
+- ~~Saturne, moins dense que l'eau~~ (programmé le 2026-12-17)
 
 ## Vendredi · Origine des mots et expressions
 - ~~« Salaire » vient du sel (et la légende des soldats payés en sel)~~ (brouillon le 2026-12-04)
@@ -37,6 +41,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Pourquoi dit-on « être sur son 31 » ? (hypothèses)~~ (brouillon le 2026-12-11)
 - ~~« Tomber dans les pommes » (déformation probable de « tomber en pâmoison »)~~ (programmé le 2026-11-20)
 - ~~« Avoir le cafard » (sens popularisé par Baudelaire)~~ (programmé le 2026-11-27)
+- ~~« Bistrot » et la légende des cosaques (hypothèses)~~ (programmé le 2026-12-18)
 
 ## Samedi · Le monde
 - ~~La Réunion, record mondial de pluie en 24 heures (cyclone Denise, 1966)~~ (programmé le 2026-11-07)
@@ -44,6 +49,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le pays aux 12 fuseaux horaires (la France, grâce à l'outre-mer)~~ (brouillon le 2026-12-12)
 - ~~Le lac Baïkal, environ 20 % de l'eau douce liquide de surface du globe~~ (programmé le 2026-11-21)
 - ~~Le Vatican, plus petit pays du monde~~ (brouillon le 2026-12-05)
+- ~~L'Australie est plus large que la Lune~~ (brouillon le 2026-12-19)
 
 ## Dimanche · Vrai ou faux
 - ~~« On n'utilise que 10 % de notre cerveau »~~ (brouillon le 2026-12-06)
@@ -51,6 +57,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~« La Grande Muraille de Chine se voit depuis l'espace à l'œil nu »~~ (programmé le 2026-11-08)
 - ~~« La foudre ne tombe jamais deux fois au même endroit »~~ (programmé le 2026-11-29)
 - ~~« Les chauves-souris sont aveugles »~~ (brouillon le 2026-12-13)
+- ~~« Le sang est bleu dans les veines »~~ (brouillon le 2026-12-20)
 
 ## Historique
 
@@ -94,3 +101,10 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2026-12-11 | vendredi | « Se mettre sur son 31 » (hypothèses) | Buffer, BROUILLONS datés (limite de 10), voix Piper siwis |
 | 2026-12-12 | samedi | La France, pays aux 12 fuseaux horaires | Buffer, BROUILLONS datés (limite de 10), voix Piper siwis |
 | 2026-12-13 | dimanche | « Les chauves-souris sont aveugles » (FAUX) | Buffer, BROUILLONS datés (limite de 10), voix Piper siwis |
+| 2026-12-14 | lundi | Les flamants roses naissent gris | Buffer, Reel + TikTok programmés, voix Chatterbox |
+| 2026-12-15 | mardi | Le London Bridge remonté en Arizona | Buffer, Reel + TikTok programmés, voix Chatterbox |
+| 2026-12-16 | mercredi | Le cœur bat 100 000 fois par jour | Buffer, Reel + TikTok programmés, voix Chatterbox |
+| 2026-12-17 | jeudi | Saturne pourrait flotter sur l'eau | Buffer, Reel + TikTok programmés, voix Chatterbox |
+| 2026-12-18 | vendredi | « Bistrot » vient-il du russe ? (hypothèses) | Buffer, Reel + TikTok programmés, voix Chatterbox |
+| 2026-12-19 | samedi | L'Australie est plus large que la Lune | Buffer, BROUILLONS datés (limite de 10 programmés), voix Chatterbox |
+| 2026-12-20 | dimanche | « Le sang est bleu dans les veines » (FAUX) | Buffer, BROUILLONS datés (limite de 10 programmés), voix Chatterbox |
