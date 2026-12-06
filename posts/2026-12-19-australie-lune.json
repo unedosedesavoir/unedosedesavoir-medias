@@ -30,8 +30,9 @@
       "title": "Mais pas en surface",
       "p1": "La surface de la Lune est près de 5 fois celle de l'Australie.",
       "p2": "Une sphère contre une surface plane !",
-      "scene": "a large sphere moon next to a small flat cut-out of a continent shape on a table",
-      "image": "04.png"
+      "scene": "a big glowing full moon beside a much smaller flat paper cutout of the Australian continent lying on sandy ground",
+      "image": "04.png",
+      "seed": 7103
     },
     {
       "big": "Sphère",

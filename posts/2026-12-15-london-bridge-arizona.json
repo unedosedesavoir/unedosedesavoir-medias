@@ -30,8 +30,9 @@
       "title": "Démonté pierre par pierre",
       "p1": "Chaque bloc de granit est marqué pour retrouver sa place.",
       "p2": "Puis le tout traverse l'océan.",
-      "scene": "numbered granite blocks stacked on a cargo ship sailing across the ocean",
-      "image": "04.png"
+      "scene": "plain unmarked grey granite blocks stacked on the deck of a cargo ship sailing across the ocean",
+      "image": "04.png",
+      "seed": 7101
     },
     {
       "big": "1971",

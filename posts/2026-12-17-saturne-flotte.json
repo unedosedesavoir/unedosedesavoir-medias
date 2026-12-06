@@ -22,8 +22,9 @@
       "title": "Un cas unique",
       "p1": "C'est la seule planète du Système solaire moins dense que l'eau.",
       "p2": "Toutes les autres couleraient !",
-      "scene": "the planets of the solar system in a row with Saturn and its rings highlighted",
-      "image": "03.png"
+      "scene": "the ringed planet Saturn floating on the surface of a calm deep blue ocean like a beach ball, starry sky above",
+      "image": "03.png",
+      "seed": 7102
     },
     {
       "big": "×9",
