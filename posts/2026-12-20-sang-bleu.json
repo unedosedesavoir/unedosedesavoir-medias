@@ -1,0 +1,92 @@
+{
+  "pillar": "dimanche",
+  "slug": "2026-12-20-sang-bleu",
+  "date": "2026-12-20",
+  "cover": {
+    "title": "« Le sang est bleu dans les veines »",
+    "subtitle": "Vrai ou faux ?",
+    "scene": "a stylized human forearm and hand with blue veins drawn on the inside of the wrist",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "FAUX",
+      "title": "Le sang est toujours rouge",
+      "p1": "Dans les veines comme dans les artères, le sang humain est rouge.",
+      "p2": "Plus foncé quand il manque d'oxygène.",
+      "scene": "two drops of blood side by side, one bright red and one dark red",
+      "image": "02.png"
+    },
+    {
+      "big": "Fer",
+      "title": "La faute à l'hémoglobine",
+      "p1": "Sa couleur vient de l'hémoglobine, une protéine qui contient du fer.",
+      "p2": "C'est elle qui transporte l'oxygène.",
+      "scene": "stylized red blood cells floating in a vessel with tiny oxygen bubbles",
+      "image": "03.png"
+    },
+    {
+      "big": "Lumière",
+      "title": "Une illusion d'optique",
+      "p1": "La peau laisse passer le rouge et renvoie surtout le bleu.",
+      "p2": "Les veines paraissent donc bleutées.",
+      "scene": "beams of red and blue light hitting a layer of skin, the blue light bouncing back",
+      "image": "04.png"
+    },
+    {
+      "big": "Cuivre",
+      "title": "Le vrai sang bleu",
+      "p1": "Pieuvres, homards ou limules ont bien du sang bleu.",
+      "p2": "Leur sang utilise du cuivre au lieu du fer.",
+      "scene": "a friendly octopus and a horseshoe crab on the sea floor with blue tinted water",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Non, votre sang n'est jamais bleu 🩸\nLes veines paraissent bleues à cause de la lumière.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "vraioufaux",
+    "ideerecue",
+    "corpshumain",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Le sang est-il bleu dans les veines ? Vrai ou faux",
+  "sources": [
+    "https://www.livescience.com/why-veins-blue-arteries-red",
+    "https://askabiologist.asu.edu/questions/is-blood-blue"
+  ],
+  "voix": [
+    {
+      "say": "Le sang est bleu dans les veines. Vrai ou faux ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Faux ! Le sang humain est toujours rouge, simplement plus foncé quand il manque d'oxygène.",
+      "image": "02.png",
+      "big": "FAUX"
+    },
+    {
+      "say": "Sa couleur vient de l'hémoglobine, une protéine qui contient du fer.",
+      "image": "03.png"
+    },
+    {
+      "say": "Si les veines paraissent bleues, c'est une illusion due à la lumière qui traverse la peau.",
+      "image": "04.png"
+    },
+    {
+      "say": "Le vrai sang bleu existe chez la pieuvre ou le homard, grâce au cuivre.",
+      "image": "05.png",
+      "big": "Cuivre"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

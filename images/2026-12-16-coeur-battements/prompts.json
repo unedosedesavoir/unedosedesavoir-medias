@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-16-coeur-battements",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a stylized anatomical human heart glowing softly with gentle pulse lines around it. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 47570635
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a stylized anatomical heart next to a heartbeat line on a monitor. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 177886341
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a stylized heart pumping red liquid into a large glass measuring jug. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 825372179
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a stylized anatomical heart on one side of a balance scale and a soda can on the other. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 941696944
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a stylized heart wearing running shoes crossing a finish line ribbon. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 629222694
+    }
+  ]
+}

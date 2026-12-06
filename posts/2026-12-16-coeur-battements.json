@@ -1,0 +1,97 @@
+{
+  "pillar": "mercredi",
+  "slug": "2026-12-16-coeur-battements",
+  "date": "2026-12-16",
+  "cover": {
+    "title": "Votre cœur bat 100 000 fois par jour",
+    "subtitle": "Le muscle qui ne s'arrête jamais",
+    "scene": "a stylized anatomical human heart glowing softly with gentle pulse lines around it",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "100 000",
+      "title": "Battements par jour",
+      "p1": "Au repos, le cœur d'un adulte bat environ 100 000 fois par jour.",
+      "p2": "Sans jamais prendre de pause.",
+      "scene": "a stylized anatomical heart next to a heartbeat line on a monitor",
+      "image": "02.png"
+    },
+    {
+      "big": "5 L",
+      "title": "Plus de 5 litres par minute",
+      "p1": "À chaque minute, il pompe plus de 5 litres de sang.",
+      "p2": "L'équivalent d'un grand seau, chaque minute.",
+      "scene": "a stylized heart pumping red liquid into a large glass measuring jug",
+      "image": "03.png"
+    },
+    {
+      "big": "300 g",
+      "title": "Pas plus lourd qu'une canette",
+      "p1": "Il pèse entre 200 et 425 grammes environ.",
+      "p2": "À peu près le poids d'une canette de soda.",
+      "scene": "a stylized anatomical heart on one side of a balance scale and a soda can on the other",
+      "image": "04.png"
+    },
+    {
+      "big": "2,5 Mds",
+      "title": "Des milliards de battements",
+      "p1": "Sur une vie, il bat plus de 2,5 milliards de fois.",
+      "p2": "Un vrai marathonien !",
+      "scene": "a stylized heart wearing running shoes crossing a finish line ribbon",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Votre cœur bat environ 100 000 fois par jour ❤️\nEt pompe plus de 5 litres de sang chaque minute.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "corpshumain",
+    "coeur",
+    "sante",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Votre cœur bat 100 000 fois par jour",
+  "sources": [
+    "https://www.livescience.com/34655-human-heart.html",
+    "https://health.clevelandclinic.org/facts-about-the-heart"
+  ],
+  "voix": [
+    {
+      "say": "Votre cœur bat environ cent mille fois par jour.",
+      "sub": "Votre cœur bat environ 100 000 fois par jour.",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Au repos, sans jamais prendre de pause.",
+      "image": "02.png",
+      "big": "100 000"
+    },
+    {
+      "say": "Chaque minute, il pompe plus de cinq litres de sang.",
+      "sub": "Chaque minute, il pompe plus de 5 litres de sang.",
+      "image": "03.png",
+      "big": "5 L"
+    },
+    {
+      "say": "Et pourtant, il ne pèse qu'environ trois cents grammes, le poids d'une canette.",
+      "sub": "Et pourtant, il ne pèse qu'environ 300 grammes, le poids d'une canette.",
+      "image": "04.png"
+    },
+    {
+      "say": "Sur une vie, il bat plus de deux milliards et demi de fois !",
+      "sub": "Sur une vie, il bat plus de 2,5 milliards de fois !",
+      "image": "05.png",
+      "big": "2,5 Mds"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

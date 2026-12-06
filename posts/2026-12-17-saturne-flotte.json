@@ -1,0 +1,95 @@
+{
+  "pillar": "jeudi",
+  "slug": "2026-12-17-saturne-flotte",
+  "date": "2026-12-17",
+  "cover": {
+    "title": "Saturne pourrait flotter sur l'eau",
+    "subtitle": "La planète la moins dense",
+    "scene": "the planet Saturn with its rings floating in a giant bathtub of water in outer space",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "0,7",
+      "title": "Moins dense que l'eau",
+      "p1": "La densité moyenne de Saturne est d'environ 0,7 g/cm³.",
+      "p2": "Celle de l'eau : 1 g/cm³.",
+      "scene": "the planet Saturn with rings next to a simple drop of water, stars in background",
+      "image": "02.png"
+    },
+    {
+      "big": "Seule",
+      "title": "Un cas unique",
+      "p1": "C'est la seule planète du Système solaire moins dense que l'eau.",
+      "p2": "Toutes les autres couleraient !",
+      "scene": "the planets of the solar system in a row with Saturn and its rings highlighted",
+      "image": "03.png"
+    },
+    {
+      "big": "×9",
+      "title": "Géante mais légère",
+      "p1": "Elle est environ 9 fois plus large que la Terre.",
+      "p2": "Mais faite surtout d'hydrogène et d'hélium.",
+      "scene": "a huge Saturn with rings next to a tiny Earth to show the size difference",
+      "image": "04.png"
+    },
+    {
+      "big": "?",
+      "title": "Une baignoire géante",
+      "p1": "Pour la voir flotter, il faudrait une baignoire de 120 000 km.",
+      "p2": "Une simple expérience de pensée !",
+      "scene": "a cartoon bathtub floating in space with a small Saturn bobbing in the water like a rubber duck",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Saturne est moins dense que l'eau 🪐\nDans une baignoire géante, elle flotterait !\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "espace",
+    "saturne",
+    "astronomie",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Saturne pourrait flotter dans une baignoire géante",
+  "sources": [
+    "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water",
+    "https://coolcosmos.ipac.caltech.edu/ask/113-Can-Saturn-really-float-on-water-"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que Saturne pourrait flotter sur l'eau ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Sa densité moyenne est d'environ zéro virgule sept, contre un pour l'eau.",
+      "sub": "Sa densité moyenne est d'environ 0,7, contre 1 pour l'eau.",
+      "image": "02.png",
+      "big": "0,7"
+    },
+    {
+      "say": "C'est la seule planète du Système solaire moins dense que l'eau.",
+      "image": "03.png"
+    },
+    {
+      "say": "Neuf fois plus large que la Terre, elle est faite surtout d'hydrogène et d'hélium.",
+      "sub": "9 fois plus large que la Terre, elle est faite surtout d'hydrogène et d'hélium.",
+      "image": "04.png",
+      "big": "×9"
+    },
+    {
+      "say": "Il faudrait juste une baignoire de cent vingt mille kilomètres !",
+      "sub": "Il faudrait juste une baignoire de 120 000 km !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

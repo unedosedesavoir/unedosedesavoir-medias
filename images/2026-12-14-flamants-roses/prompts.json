@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-14-flamants-roses",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a cute pink flamingo standing on one leg in a shallow salt lagoon. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 695014269
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a fluffy grey flamingo chick next to its pink parent in a lagoon. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 571641880
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a pink flamingo with its head upside down filtering water full of tiny orange shrimp and algae. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 749750926
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a close-up of bright pink and orange flamingo feathers. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 31883565
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of two flamingos side by side, one vivid pink and one very pale whitish pink. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 250327483
+    }
+  ]
+}

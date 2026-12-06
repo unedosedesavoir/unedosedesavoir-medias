@@ -1,0 +1,97 @@
+{
+  "pillar": "vendredi",
+  "slug": "2026-12-18-bistrot-cosaques",
+  "date": "2026-12-18",
+  "cover": {
+    "title": "« Bistrot » vient-il du russe ?",
+    "subtitle": "La belle légende des cosaques",
+    "scene": "a cozy little Parisian corner cafe with a striped awning, small round tables and chairs",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1814",
+      "title": "La légende",
+      "p1": "En 1814, des soldats russes à Paris auraient crié « bystro ! ».",
+      "p2": "En russe, cela veut dire « vite ! ».",
+      "scene": "an old 19th century Paris street with a small tavern and a horse tied outside, evening light",
+      "image": "02.png"
+    },
+    {
+      "big": "60 ans",
+      "title": "Un mot trop tardif",
+      "p1": "Mais « bistro » n'apparaît à l'écrit qu'à la fin du XIXe siècle.",
+      "p2": "Plus de 60 ans après le passage des Russes !",
+      "scene": "an old open book and a quill pen on a wooden desk next to a calendar",
+      "image": "03.png"
+    },
+    {
+      "big": "Bistrouille",
+      "title": "Une piste : la boisson",
+      "p1": "Le mot viendrait peut-être de « bistrouille », un alcool bon marché.",
+      "p2": "Une hypothèse, pas une certitude.",
+      "scene": "a small glass of coffee and a little bottle of brandy on a zinc cafe counter",
+      "image": "04.png"
+    },
+    {
+      "big": "Bistraud",
+      "title": "Ou le petit serviteur",
+      "p1": "Autre hypothèse : le poitevin « bistraud », petit domestique.",
+      "p2": "L'origine exacte reste un mystère.",
+      "scene": "a waiter's tray with a coffee cup and a folded white towel on a cafe table",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "« Bistrot » viendrait du russe « bystro », « vite » ? ☕\nUne jolie légende… que les dates contredisent.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "etymologie",
+    "languefrancaise",
+    "motsfrancais",
+    "histoire",
+    "apprendre"
+  ],
+  "tiktok_title": "« Bistrot » vient-il vraiment du russe ?",
+  "sources": [
+    "https://www.worldwidewords.org/qa-bis1.html",
+    "https://en.wikipedia.org/wiki/Bistro",
+    "https://www.napoleon.org/magazine/dico-d-epoque/bistrot/"
+  ],
+  "voix": [
+    {
+      "say": "Le mot bistrot vient-il vraiment du russe ?",
+      "sub": "Le mot « bistrot » vient-il vraiment du russe ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "La légende dit qu'en mil huit cent quatorze, des soldats russes criaient bystro, vite, dans les cafés de Paris.",
+      "sub": "La légende dit qu'en 1814, des soldats russes criaient « bystro », « vite », dans les cafés de Paris.",
+      "image": "02.png",
+      "big": "1814"
+    },
+    {
+      "say": "Mais le mot n'apparaît à l'écrit que plus de soixante ans plus tard.",
+      "sub": "Mais le mot n'apparaît à l'écrit que plus de 60 ans plus tard.",
+      "image": "03.png"
+    },
+    {
+      "say": "Il viendrait peut-être de bistrouille, un alcool bon marché…",
+      "sub": "Il viendrait peut-être de « bistrouille », un alcool bon marché…",
+      "image": "04.png"
+    },
+    {
+      "say": "ou du poitevin bistraud, le petit domestique. Le mystère reste entier !",
+      "sub": "ou du poitevin « bistraud », le petit domestique. Le mystère reste entier !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

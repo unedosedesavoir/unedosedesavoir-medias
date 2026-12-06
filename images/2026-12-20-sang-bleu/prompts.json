@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-20-sang-bleu",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a stylized human forearm and hand with blue veins drawn on the inside of the wrist. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 595708379
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of two drops of blood side by side, one bright red and one dark red. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 739131829
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of stylized red blood cells floating in a vessel with tiny oxygen bubbles. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 561284899
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of beams of red and blue light hitting a layer of skin, the blue light bouncing back. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 243639936
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a friendly octopus and a horseshoe crab on the sea floor with blue tinted water. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 25982486
+    }
+  ]
+}

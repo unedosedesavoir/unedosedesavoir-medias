@@ -1,0 +1,96 @@
+{
+  "pillar": "mardi",
+  "slug": "2026-12-15-london-bridge-arizona",
+  "date": "2026-12-15",
+  "cover": {
+    "title": "Le pont de Londres est… en Arizona",
+    "subtitle": "Vendu, démonté, puis reconstruit",
+    "scene": "an old grey granite arched stone bridge standing in a sunny desert landscape by a blue lake",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1831",
+      "title": "Un pont de Londres",
+      "p1": "Le London Bridge de granit ouvre en 1831 sur la Tamise.",
+      "p2": "Mais il ne supporte plus le trafic du XXe siècle.",
+      "scene": "an old granite arched stone bridge over a river in a 19th century city, old buildings and steamboats",
+      "image": "02.png"
+    },
+    {
+      "big": "1968",
+      "title": "Mis en vente",
+      "p1": "En 1968, la ville de Londres le vend à l'Américain Robert McCulloch.",
+      "p2": "Prix : environ 2,46 millions de dollars !",
+      "scene": "a stack of dollar banknotes and a gavel next to a small model of a stone arch bridge",
+      "image": "03.png"
+    },
+    {
+      "big": "Blocs",
+      "title": "Démonté pierre par pierre",
+      "p1": "Chaque bloc de granit est marqué pour retrouver sa place.",
+      "p2": "Puis le tout traverse l'océan.",
+      "scene": "numbered granite blocks stacked on a cargo ship sailing across the ocean",
+      "image": "04.png"
+    },
+    {
+      "big": "1971",
+      "title": "Inauguré dans le désert",
+      "p1": "Le pont est réinauguré en 1971 à Lake Havasu City.",
+      "p2": "Non, l'acheteur ne pensait pas acheter Tower Bridge !",
+      "scene": "a granite arched bridge over a blue canal in an Arizona desert town with palm trees and red mountains",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le pont de Londres se trouve… en Arizona 🌉\nVendu en 1968, démonté pierre par pierre, puis reconstruit.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "histoire",
+    "londres",
+    "anecdote",
+    "histoireinsolite",
+    "apprendre"
+  ],
+  "tiktok_title": "Le pont de Londres a été vendu… et remonté en Arizona",
+  "sources": [
+    "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)",
+    "https://www.history.com/articles/how-london-bridge-ended-up-in-arizona"
+  ],
+  "voix": [
+    {
+      "say": "Le pont de Londres se trouve aujourd'hui… en Arizona.",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Ouvert en mil huit cent trente et un, il ne supportait plus le trafic moderne.",
+      "sub": "Ouvert en 1831, il ne supportait plus le trafic moderne.",
+      "image": "02.png",
+      "big": "1831"
+    },
+    {
+      "say": "En mil neuf cent soixante-huit, Londres le vend à un Américain pour environ deux millions et demi de dollars.",
+      "sub": "En 1968, Londres le vend à un Américain pour environ 2,5 millions de dollars.",
+      "image": "03.png",
+      "big": "1968"
+    },
+    {
+      "say": "Chaque bloc de granit est marqué, puis le pont traverse l'océan.",
+      "image": "04.png"
+    },
+    {
+      "say": "Il est réinauguré dans le désert en mil neuf cent soixante et onze.",
+      "sub": "Il est réinauguré dans le désert en 1971.",
+      "image": "05.png",
+      "big": "1971"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

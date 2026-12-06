@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-18-bistrot-cosaques",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a cozy little Parisian corner cafe with a striped awning, small round tables and chairs. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 124001083
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an old 19th century Paris street with a small tavern and a horse tied outside, evening light. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 764263538
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of an old open book and a quill pen on a wooden desk next to a calendar. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 552862436
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a small glass of coffee and a little bottle of brandy on a zinc cafe counter. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 302394183
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a waiter's tray with a coffee cup and a folded white towel on a cafe table. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 984073681
+    }
+  ]
+}

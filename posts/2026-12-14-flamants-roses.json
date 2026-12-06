@@ -1,0 +1,92 @@
+{
+  "pillar": "lundi",
+  "slug": "2026-12-14-flamants-roses",
+  "date": "2026-12-14",
+  "cover": {
+    "title": "Les flamants ne naissent pas roses",
+    "subtitle": "Leur couleur vient de leur assiette",
+    "scene": "a cute pink flamingo standing on one leg in a shallow salt lagoon",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Gris",
+      "title": "Des poussins gris",
+      "p1": "À l'éclosion, le poussin de flamant a un duvet gris terne.",
+      "p2": "Le rose n'arrive qu'avec les nouvelles plumes.",
+      "scene": "a fluffy grey flamingo chick next to its pink parent in a lagoon",
+      "image": "02.png"
+    },
+    {
+      "big": "Carotène",
+      "title": "Un pigment dans la nourriture",
+      "p1": "Algues, larves et petites crevettes contiennent des caroténoïdes.",
+      "p2": "Le même type de pigment que dans la carotte !",
+      "scene": "a pink flamingo with its head upside down filtering water full of tiny orange shrimp and algae",
+      "image": "03.png"
+    },
+    {
+      "big": "Plumes",
+      "title": "Stocké dans les plumes",
+      "p1": "Digérés, ces pigments se déposent dans les plumes et la peau.",
+      "p2": "Plus le menu en contient, plus le rose est vif.",
+      "scene": "a close-up of bright pink and orange flamingo feathers",
+      "image": "04.png"
+    },
+    {
+      "big": "Pâle",
+      "title": "Sans eux, il pâlit",
+      "p1": "Privé de caroténoïdes, un flamant produit des plumes bien plus pâles.",
+      "p2": "D'où les compléments donnés dans les zoos.",
+      "scene": "two flamingos side by side, one vivid pink and one very pale whitish pink",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Les flamants roses naissent… gris 🦩\nLeur couleur vient des pigments de ce qu'ils mangent.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "animaux",
+    "flamantrose",
+    "nature",
+    "oiseaux",
+    "apprendre"
+  ],
+  "tiktok_title": "Pourquoi les flamants roses sont-ils roses ?",
+  "sources": [
+    "https://www.britannica.com/story/why-are-flamingos-pink",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que les flamants roses ne naissent pas roses ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "À l'éclosion, le poussin de flamant est tout gris.",
+      "image": "02.png",
+      "big": "Gris"
+    },
+    {
+      "say": "Le rose vient de sa nourriture : des algues et de petites crevettes riches en caroténoïdes.",
+      "image": "03.png"
+    },
+    {
+      "say": "Une fois digérés, ces pigments se déposent dans ses plumes.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et sans eux, ses nouvelles plumes deviennent bien plus pâles.",
+      "image": "05.png",
+      "big": "Pâle"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

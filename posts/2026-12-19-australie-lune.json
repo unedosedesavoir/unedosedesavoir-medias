@@ -1,0 +1,96 @@
+{
+  "pillar": "samedi",
+  "slug": "2026-12-19-australie-lune",
+  "date": "2026-12-19",
+  "cover": {
+    "title": "L'Australie est plus large que la Lune",
+    "subtitle": "Une comparaison qui surprend",
+    "scene": "the full moon hanging above the red Australian outback with a big rock formation",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "3 475 km",
+      "title": "Le diamètre de la Lune",
+      "p1": "La Lune mesure environ 3 475 km de diamètre.",
+      "p2": "Un peu moins que la largeur de l'Australie…",
+      "scene": "the full moon in a dark starry sky with a measuring tape stretched across it",
+      "image": "02.png"
+    },
+    {
+      "big": "4 000 km",
+      "title": "La largeur de l'Australie",
+      "p1": "D'est en ouest, l'Australie s'étend sur environ 4 000 km.",
+      "p2": "Elle dépasse donc la largeur de la Lune !",
+      "scene": "a simple flat map shape of the Australian continent seen from above surrounded by blue ocean",
+      "image": "03.png"
+    },
+    {
+      "big": "×5",
+      "title": "Mais pas en surface",
+      "p1": "La surface de la Lune est près de 5 fois celle de l'Australie.",
+      "p2": "Une sphère contre une surface plane !",
+      "scene": "a large sphere moon next to a small flat cut-out of a continent shape on a table",
+      "image": "04.png"
+    },
+    {
+      "big": "Sphère",
+      "title": "Comparer, c'est tricher un peu",
+      "p1": "La Lune est une boule : on compare un diamètre à une largeur.",
+      "p2": "Mais l'image reste frappante !",
+      "scene": "a kangaroo looking up at a giant full moon rising over the desert",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "L'Australie est plus large que la Lune 🌏\nEnviron 4 000 km d'est en ouest, contre 3 475 km pour la Lune.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "monde",
+    "geographie",
+    "australie",
+    "lune",
+    "apprendre"
+  ],
+  "tiktok_title": "L'Australie est plus large que la Lune !",
+  "sources": [
+    "https://www.snopes.com/fact-check/australia-wider-than-earths-moon/",
+    "https://theconversation.com/how-big-is-the-moon-let-me-compare-118840"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que l'Australie est plus large que la Lune ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "La Lune mesure environ trois mille quatre cent soixante-quinze kilomètres de diamètre.",
+      "sub": "La Lune mesure environ 3 475 km de diamètre.",
+      "image": "02.png",
+      "big": "3 475 km"
+    },
+    {
+      "say": "L'Australie, elle, s'étend sur environ quatre mille kilomètres d'est en ouest.",
+      "sub": "L'Australie, elle, s'étend sur environ 4 000 km d'est en ouest.",
+      "image": "03.png",
+      "big": "4 000 km"
+    },
+    {
+      "say": "Mais en surface, la Lune reste près de cinq fois plus grande.",
+      "sub": "Mais en surface, la Lune reste près de 5 fois plus grande.",
+      "image": "04.png",
+      "big": "×5"
+    },
+    {
+      "say": "Car la Lune est une boule, et l'Australie une surface plane !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

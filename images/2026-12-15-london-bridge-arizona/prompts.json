@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-15-london-bridge-arizona",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of an old grey granite arched stone bridge standing in a sunny desert landscape by a blue lake. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 1158041
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an old granite arched stone bridge over a river in a 19th century city, old buildings and steamboats. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 197648459
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a stack of dollar banknotes and a gavel next to a small model of a stone arch bridge. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 126819549
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of numbered granite blocks stacked on a cargo ship sailing across the ocean. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 805570430
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a granite arched bridge over a blue canal in an Arizona desert town with palm trees and red mountains. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 479846888
+    }
+  ]
+}
