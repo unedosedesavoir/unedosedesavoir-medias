@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-21-rennes-yeux",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a reindeer with large antlers standing in snowy arctic tundra at twilight, its eyes glowing softly. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 689539877
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a reindeer grazing on green summer tundra under a bright midnight sun. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 184096306
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a reindeer in deep blue polar night snow with a crescent moon and stars. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 388856484
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a simplified cross-section diagram of a large animal eye with a shiny reflective mirror layer at the back, light rays bouncing. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 268933895
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a reindeer herd walking through snowy forest in dim blue twilight, a wolf silhouette far in the distance. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 728097169
+    }
+  ]
+}

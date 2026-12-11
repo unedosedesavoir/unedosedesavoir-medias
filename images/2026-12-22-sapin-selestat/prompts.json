@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-22-sapin-selestat",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a small decorated fir tree with red apples inside an old half-timbered Alsatian house, Renaissance era. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 227983462
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an old open account ledger book with a quill and an inkwell on a wooden table, candle light. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 786045377
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a forest of fir trees in winter with a small lantern hanging on a wooden post, no people. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 527938391
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a fir branch hung with small red apples and round white wafers. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 147444468
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of shiny glass Christmas baubles and a lit candle on a fir branch. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 144264802
+    }
+  ]
+}

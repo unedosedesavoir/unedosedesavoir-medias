@@ -1,0 +1,92 @@
+{
+  "pillar": "jeudi",
+  "slug": "2026-12-24-flocons-six-branches",
+  "date": "2026-12-24",
+  "cover": {
+    "title": "Pourquoi les flocons ont six branches",
+    "subtitle": "Le secret est dans l'eau",
+    "scene": "a large six-branched snowflake crystal floating in a dark winter night sky with smaller snowflakes",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "6",
+      "title": "Toujours six côtés",
+      "p1": "Les cristaux de neige ont une symétrie à six côtés.",
+      "p2": "Même les plus simples, en forme de plaque.",
+      "scene": "three simple six-pointed snowflake ice crystals side by side, each a hexagonal plate with six short arms, symmetrical",
+      "image": "02.png",
+      "seed": 5102
+    },
+    {
+      "big": "H₂O",
+      "title": "La faute à l'eau",
+      "p1": "En gelant, les molécules d'eau s'assemblent en anneaux hexagonaux.",
+      "p2": "Le cristal reprend cette forme en grand.",
+      "scene": "a honeycomb lattice of small blue spheres linked together, stylized molecular structure, no letters",
+      "image": "03.png"
+    },
+    {
+      "big": "Pointes",
+      "title": "Des branches qui poussent",
+      "p1": "Les coins de l'hexagone captent plus vite la vapeur d'eau.",
+      "p2": "Ils s'allongent et forment six bras.",
+      "scene": "a hexagonal ice crystal growing six branching arms, sequence of growth stages side by side",
+      "image": "04.png"
+    },
+    {
+      "big": "Blanc",
+      "title": "Transparents, et pourtant blancs",
+      "p1": "Chaque cristal de glace est transparent.",
+      "p2": "Leurs facettes diffusent la lumière : la neige paraît blanche.",
+      "scene": "sunlight beams hitting a pile of snow crystals and scattering in all directions",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Pourquoi les flocons de neige ont-ils toujours six branches ? ❄️\nTout vient de la forme des molécules d'eau quand elles gèlent.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "science",
+    "physique",
+    "neige",
+    "flocon",
+    "hiver"
+  ],
+  "tiktok_title": "Pourquoi les flocons de neige ont-ils six branches ?",
+  "sources": [
+    "https://www.scientificamerican.com/article/why-do-snowflakes-crystal/",
+    "https://www.metoffice.gov.uk/learning/snow/snowflake"
+  ],
+  "voix": [
+    {
+      "say": "Pourquoi les flocons de neige ont-ils toujours six branches ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Tous les cristaux de neige ont une symétrie à six côtés, même les plus simples.",
+      "image": "02.png",
+      "big": "6"
+    },
+    {
+      "say": "En gelant, les molécules d'eau s'assemblent en anneaux à six côtés, et le cristal reprend cette forme.",
+      "image": "03.png"
+    },
+    {
+      "say": "Les coins de l'hexagone captent plus vite la vapeur d'eau : ils s'allongent et forment six bras.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et chaque cristal est transparent : c'est la lumière diffusée qui rend la neige blanche.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

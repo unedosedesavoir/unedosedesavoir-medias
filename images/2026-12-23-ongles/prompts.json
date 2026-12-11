@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-23-ongles",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a stylized hand and a bare foot side by side with clean neat nails, simple background. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 905704053
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a stylized hand with a small ruler next to one fingernail. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 215916331
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a stylized bare foot with toes next to a small snail, playful. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 366571453
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a curled ram horn next to a long strand of dark hair, two simple objects. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 4245
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a single large stylized index finger pointing up, seen from the back, its fingernail clearly visible with a pale half-moon at the base, cream background. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 6102
+    }
+  ]
+}

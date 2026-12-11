@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-24-flocons-six-branches",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a large six-branched snowflake crystal floating in a dark winter night sky with smaller snowflakes. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 677645
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of three simple six-pointed snowflake ice crystals side by side, each a hexagonal plate with six short arms, symmetrical. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 5102
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a honeycomb lattice of small blue spheres linked together, stylized molecular structure, no letters. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 273372480
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a hexagonal ice crystal growing six branching arms, sequence of growth stages side by side. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 434404579
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of sunlight beams hitting a pile of snow crystals and scattering in all directions. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 860390005
+    }
+  ]
+}

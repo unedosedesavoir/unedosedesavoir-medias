@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-27-sucre-enfants",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a festive table covered with candies, chocolates, candy canes and a bowl of sugar cubes. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 134771926
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a balance scale with sugar cubes on one side and a small sweetener packet on the other, neutral. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 919017295
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of two identical glasses of pink lemonade with straws side by side on a table. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 4244
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a pair of reading glasses resting on top of a candy wrapper, symbolic of perception. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 600617082
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of colorful party balloons, confetti and streamers over an empty festive table. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 959780588
+    }
+  ]
+}

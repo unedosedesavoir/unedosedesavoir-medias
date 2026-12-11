@@ -1,0 +1,95 @@
+{
+  "pillar": "vendredi",
+  "slug": "2026-12-25-mot-noel",
+  "date": "2026-12-25",
+  "cover": {
+    "title": "D'où vient le mot « Noël » ?",
+    "subtitle": "Un jour de naissance en latin",
+    "scene": "a warm candle-lit window with a starry winter night outside and a small wreath",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Natalis",
+      "title": "Un mot latin",
+      "p1": "« Noël » vient du latin natalis dies, « jour de naissance ».",
+      "p2": "Celui de la naissance du Christ.",
+      "scene": "an ancient Roman stone tablet without inscription next to a laurel wreath and a candle",
+      "image": "02.png"
+    },
+    {
+      "big": "XIIe",
+      "title": "D'abord « naël »",
+      "p1": "Au XIIe siècle, on écrivait « naël ».",
+      "p2": "Le mot s'est transformé en « Noël ».",
+      "scene": "a medieval monk's wooden writing desk with a closed ornate book, a quill and a lit candle, no people",
+      "image": "03.png",
+      "seed": 4244
+    },
+    {
+      "big": "Natale",
+      "title": "Des cousins en Europe",
+      "p1": "Même origine pour l'italien Natale et le portugais Natal.",
+      "p2": "Et pour le catalan Nadal.",
+      "scene": "a map-like arrangement of three small decorated Christmas trees over stylized hills of southern Europe",
+      "image": "04.png"
+    },
+    {
+      "big": "Saints",
+      "title": "Un sens surprenant",
+      "p1": "Pour les saints, natalis dies désignait le jour de leur mort.",
+      "p2": "Leur « naissance » au ciel.",
+      "scene": "a peaceful glowing sunrise over clouds with soft rays of light",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Joyeux Noël ! 🎄 Mais d'où vient ce mot ?\nDu latin natalis dies, « jour de naissance ».\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "etymologie",
+    "languefrancaise",
+    "motsfrancais",
+    "noel",
+    "joyeuxnoel"
+  ],
+  "tiktok_title": "D'où vient le mot « Noël » ?",
+  "sources": [
+    "https://dictionnaire-academie.fr/article/DNP1102",
+    "https://www.dictionnaire-academie.fr/article/A9N0523",
+    "https://www.lexilogos.com/etymologie_noel.htm"
+  ],
+  "voix": [
+    {
+      "say": "Joyeux Noël ! Mais d'où vient ce mot ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Noël vient du latin natalis dies, le jour de naissance : celle du Christ.",
+      "sub": "« Noël » vient du latin natalis dies, « le jour de naissance » : celle du Christ.",
+      "image": "02.png",
+      "big": "Natalis"
+    },
+    {
+      "say": "Au douzième siècle, on écrivait encore naël.",
+      "sub": "Au XIIe siècle, on écrivait encore « naël ».",
+      "image": "03.png"
+    },
+    {
+      "say": "L'italien Natale et le portugais Natal ont la même origine.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et pour les saints, natalis dies désignait le jour de leur mort, leur naissance au ciel.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-25-mot-noel",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a warm candle-lit window with a starry winter night outside and a small wreath. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 815126418
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an ancient Roman stone tablet without inscription next to a laurel wreath and a candle. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 970298564
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a medieval monk's wooden writing desk with a closed ornate book, a quill and a lit candle, no people. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 4244
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a map-like arrangement of three small decorated Christmas trees over stylized hills of southern Europe. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 618555377
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a peaceful glowing sunrise over clouds with soft rays of light. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 944008551
+    }
+  ]
+}

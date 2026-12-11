@@ -1,0 +1,93 @@
+{
+  "pillar": "dimanche",
+  "slug": "2026-12-27-sucre-enfants",
+  "date": "2026-12-27",
+  "cover": {
+    "title": "« Le sucre rend les enfants surexcités »",
+    "subtitle": "Vrai ou faux ?",
+    "scene": "a festive table covered with candies, chocolates, candy canes and a bowl of sugar cubes",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "FAUX",
+      "title": "Aucun effet mesuré",
+      "p1": "Une méta-analyse de 1995 regroupe 23 études en double aveugle.",
+      "p2": "Le sucre ne change ni le comportement ni l'attention.",
+      "scene": "a balance scale with sugar cubes on one side and a small sweetener packet on the other, neutral",
+      "image": "02.png"
+    },
+    {
+      "big": "Placebo",
+      "title": "Personne ne savait",
+      "p1": "Les enfants recevaient du sucre ou un édulcorant.",
+      "p2": "Ni eux ni les parents ne savaient lequel.",
+      "scene": "two identical glasses of pink lemonade with straws side by side on a table",
+      "image": "03.png",
+      "seed": 4244
+    },
+    {
+      "big": "Parents",
+      "title": "Tout est dans le regard",
+      "p1": "Des mères à qui l'on dit « il a eu du sucre » le jugent plus agité.",
+      "p2": "Même s'il n'a reçu qu'un placebo.",
+      "scene": "a pair of reading glasses resting on top of a candy wrapper, symbolic of perception",
+      "image": "04.png"
+    },
+    {
+      "big": "Fête",
+      "title": "Le vrai coupable ?",
+      "p1": "Fêtes, anniversaires, excitation : le contexte joue beaucoup.",
+      "p2": "Un petit effet chez certains n'est pas exclu.",
+      "scene": "colorful party balloons, confetti and streamers over an empty festive table",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le sucre rend-il les enfants surexcités ? 🍬\nLes études en double aveugle disent non : c'est surtout une question de contexte… et de regard.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "vraioufaux",
+    "ideerecue",
+    "science",
+    "enfants",
+    "parentalite"
+  ],
+  "tiktok_title": "Le sucre rend-il les enfants hyperactifs ? Vrai ou faux",
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+    "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive"
+  ],
+  "voix": [
+    {
+      "say": "Le sucre rend les enfants surexcités. Vrai ou faux ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Plutôt faux ! Une synthèse de vingt-trois études en double aveugle n'a trouvé aucun effet sur le comportement.",
+      "sub": "Plutôt faux ! Une synthèse de 23 études en double aveugle n'a trouvé aucun effet sur le comportement.",
+      "image": "02.png",
+      "big": "FAUX"
+    },
+    {
+      "say": "Les enfants recevaient du sucre ou un édulcorant, sans que personne sache lequel.",
+      "image": "03.png"
+    },
+    {
+      "say": "Mais des mères à qui l'on disait que leur enfant avait eu du sucre le jugeaient plus agité, même avec un placebo.",
+      "image": "04.png"
+    },
+    {
+      "say": "Le vrai coupable, c'est souvent l'ambiance de fête, même si un petit effet chez certains enfants n'est pas exclu.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

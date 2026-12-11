@@ -1,0 +1,93 @@
+{
+  "pillar": "lundi",
+  "slug": "2026-12-21-rennes-yeux",
+  "date": "2026-12-21",
+  "cover": {
+    "title": "Les rennes changent de couleur d'yeux",
+    "subtitle": "Dorés l'été, bleus l'hiver",
+    "scene": "a reindeer with large antlers standing in snowy arctic tundra at twilight, its eyes glowing softly",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Été",
+      "title": "Des yeux dorés",
+      "p1": "En été, le fond de l'œil du renne reflète une lumière dorée.",
+      "p2": "Comme chez la plupart des mammifères.",
+      "scene": "a reindeer grazing on green summer tundra under a bright midnight sun",
+      "image": "02.png"
+    },
+    {
+      "big": "Hiver",
+      "title": "Des yeux bleus",
+      "p1": "En hiver, ce même fond d'œil devient d'un bleu profond.",
+      "p2": "Un cas unique chez les mammifères.",
+      "scene": "a reindeer in deep blue polar night snow with a crescent moon and stars",
+      "image": "03.png"
+    },
+    {
+      "big": "Miroir",
+      "title": "Un miroir dans l'œil",
+      "p1": "Derrière la rétine, une couche réfléchit la lumière : le tapetum.",
+      "p2": "La lumière traverse ainsi la rétine deux fois.",
+      "scene": "a simplified cross-section diagram of a large animal eye with a shiny reflective mirror layer at the back, light rays bouncing",
+      "image": "04.png"
+    },
+    {
+      "big": "Nuit",
+      "title": "Pour voir dans la nuit polaire",
+      "p1": "Pupilles dilatées tout l'hiver, fibres resserrées : le reflet vire au bleu.",
+      "p2": "La vision gagne en sensibilité, au prix de la netteté.",
+      "scene": "a reindeer herd walking through snowy forest in dim blue twilight, a wolf silhouette far in the distance",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Les yeux des rennes passent du doré au bleu selon la saison 🦌\nUne adaptation unique pour voir dans la longue nuit arctique.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "animaux",
+    "nature",
+    "renne",
+    "arctique",
+    "science"
+  ],
+  "tiktok_title": "Les yeux des rennes changent de couleur en hiver",
+  "sources": [
+    "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+    "https://www.sciencenews.org/blog/wild-things/reindeer-eyes-change-color-winter-darkness",
+    "https://pubmed.ncbi.nlm.nih.gov/24174115/"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que les yeux des rennes changent de couleur avec les saisons ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "En été, le fond de leur œil reflète une lumière dorée, comme chez la plupart des mammifères.",
+      "image": "02.png",
+      "big": "Été"
+    },
+    {
+      "say": "En hiver, il devient d'un bleu profond, un cas unique chez les mammifères.",
+      "image": "03.png",
+      "big": "Hiver"
+    },
+    {
+      "say": "Ce reflet vient d'un miroir placé derrière la rétine, le tapetum, qui renvoie la lumière.",
+      "image": "04.png"
+    },
+    {
+      "say": "Pendant la nuit polaire, ce miroir bleu rend leur vision plus sensible, au prix d'un peu de netteté.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

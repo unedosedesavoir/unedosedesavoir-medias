@@ -1,0 +1,97 @@
+{
+  "pillar": "mercredi",
+  "slug": "2026-12-23-ongles",
+  "date": "2026-12-23",
+  "cover": {
+    "title": "Vos ongles poussent à deux vitesses",
+    "subtitle": "Les mains vont deux fois plus vite",
+    "scene": "a stylized hand and a bare foot side by side with clean neat nails, simple background",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "3,5 mm",
+      "title": "Les ongles des mains",
+      "p1": "Ils poussent d'environ 3,5 mm par mois.",
+      "p2": "À peu près un dixième de millimètre par jour.",
+      "scene": "a stylized hand with a small ruler next to one fingernail",
+      "image": "02.png"
+    },
+    {
+      "big": "1,6 mm",
+      "title": "Les ongles des pieds",
+      "p1": "Ils poussent d'environ 1,6 mm par mois.",
+      "p2": "Plus de deux fois moins vite que ceux des mains.",
+      "scene": "a stylized bare foot with toes next to a small snail, playful",
+      "image": "03.png"
+    },
+    {
+      "big": "Kératine",
+      "title": "Une protéine dure",
+      "p1": "L'ongle est fait de kératine, comme les cheveux.",
+      "p2": "La même famille de protéines que les cornes.",
+      "scene": "a curled ram horn next to a long strand of dark hair, two simple objects",
+      "image": "04.png",
+      "seed": 4245
+    },
+    {
+      "big": "Matrice",
+      "title": "Tout part de la base",
+      "p1": "La kératine est produite sous la peau, à la base de l'ongle.",
+      "p2": "La petite lune blanche en est la partie visible.",
+      "scene": "a single large stylized index finger pointing up, seen from the back, its fingernail clearly visible with a pale half-moon at the base, cream background",
+      "image": "05.png",
+      "seed": 6102
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Vos ongles de mains poussent plus de deux fois plus vite que ceux des pieds 💅\nEnviron 3,5 mm par mois contre 1,6 mm.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "corpshumain",
+    "sante",
+    "science",
+    "ongles",
+    "apprendre"
+  ],
+  "tiktok_title": "Pourquoi vos ongles de pieds poussent moins vite",
+  "sources": [
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112380",
+    "https://pubmed.ncbi.nlm.nih.gov/19744178/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK513133/"
+  ],
+  "voix": [
+    {
+      "say": "Vos ongles ne poussent pas tous à la même vitesse.",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Ceux des mains gagnent environ trois millimètres et demi par mois.",
+      "sub": "Ceux des mains gagnent environ 3,5 mm par mois.",
+      "image": "02.png",
+      "big": "3,5 mm"
+    },
+    {
+      "say": "Ceux des pieds, à peine un virgule six millimètre : plus de deux fois moins vite.",
+      "sub": "Ceux des pieds, à peine 1,6 mm : plus de deux fois moins vite.",
+      "image": "03.png",
+      "big": "1,6 mm"
+    },
+    {
+      "say": "Ils sont faits de kératine, la même protéine que les cheveux.",
+      "image": "04.png"
+    },
+    {
+      "say": "Elle est produite à la base de l'ongle, dont la petite lune blanche est la partie visible.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

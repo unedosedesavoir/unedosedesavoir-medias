@@ -1,0 +1,94 @@
+{
+  "pillar": "mardi",
+  "slug": "2026-12-22-sapin-selestat",
+  "date": "2026-12-22",
+  "cover": {
+    "title": "Le sapin de Noël est né en Alsace ?",
+    "subtitle": "La plus ancienne trace date de 1521",
+    "scene": "a small decorated fir tree with red apples inside an old half-timbered Alsatian house, Renaissance era",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1521",
+      "title": "Une ligne dans un registre",
+      "p1": "En 1521, les comptes de Sélestat mentionnent des sapins pour Noël.",
+      "p2": "La plus ancienne trace écrite connue.",
+      "scene": "an old open account ledger book with a quill and an inkwell on a wooden table, candle light",
+      "image": "02.png"
+    },
+    {
+      "big": "4",
+      "title": "Des gardes pour les sapins",
+      "p1": "La ville paie 4 schillings à des gardes forestiers.",
+      "p2": "Ils surveillent les sapins à partir du 21 décembre.",
+      "scene": "a forest of fir trees in winter with a small lantern hanging on a wooden post, no people",
+      "image": "03.png"
+    },
+    {
+      "big": "Pommes",
+      "title": "Des pommes et des hosties",
+      "p1": "Au XVIe siècle, on y accroche pommes rouges et hosties.",
+      "p2": "Le péché et la rédemption.",
+      "scene": "a fir branch hung with small red apples and round white wafers",
+      "image": "04.png"
+    },
+    {
+      "big": "Verre",
+      "title": "Puis vinrent les boules",
+      "p1": "Plus tard, les pommes cèdent la place aux friandises et aux bougies.",
+      "p2": "Puis aux boules de verre, au XIXe siècle.",
+      "scene": "shiny glass Christmas baubles and a lit candle on a fir branch",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "La plus ancienne mention écrite d'un sapin de Noël vient d'Alsace 🎄\nSélestat, 1521 : quelques sapins notés dans les comptes de la ville.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "histoire",
+    "noel",
+    "sapindenoel",
+    "alsace",
+    "patrimoine"
+  ],
+  "tiktok_title": "La plus ancienne trace du sapin de Noël : Sélestat, 1521",
+  "sources": [
+    "https://www.selestat-haut-koenigsbourg.com/sites/default/files/histoire-arbre-de-noel.pdf",
+    "https://fr.geneawiki.com/wiki/67462_-_S%C3%A9lestat_-_Tranches_de_vies"
+  ],
+  "voix": [
+    {
+      "say": "D'où vient la tradition du sapin de Noël ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "En mil cinq cent vingt et un, les comptes de la ville de Sélestat, en Alsace, mentionnent des sapins pour Noël : la plus ancienne trace écrite connue.",
+      "sub": "En 1521, les comptes de la ville de Sélestat, en Alsace, mentionnent des sapins pour Noël : la plus ancienne trace écrite connue.",
+      "image": "02.png",
+      "big": "1521"
+    },
+    {
+      "say": "La ville paie quatre schillings à des gardes forestiers pour surveiller les sapins à partir du vingt et un décembre.",
+      "sub": "La ville paie 4 schillings à des gardes forestiers pour surveiller les sapins à partir du 21 décembre.",
+      "image": "03.png"
+    },
+    {
+      "say": "Au seizième siècle, on y accroche des pommes rouges et des hosties.",
+      "sub": "Au XVIe siècle, on y accroche des pommes rouges et des hosties.",
+      "image": "04.png"
+    },
+    {
+      "say": "Plus tard viendront les friandises, les bougies, puis les boules de verre.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

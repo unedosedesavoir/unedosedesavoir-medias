@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-26-secretariat-pere-noel",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a big dark charcoal postal sack overflowing with white, green and orange envelopes, a few snowflakes. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 6101
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a vintage French village post office counter with a stack of envelopes and a stamp, 1950s style, no people. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 700770976
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a vintage typewriter with a blank sheet of paper and a red envelope on a desk. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 623702070
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a globe surrounded by flying envelopes and paper planes. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 234819989
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a tropical island with a volcano and palm trees with envelopes flying toward the sky. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 50602243
+    }
+  ]
+}
