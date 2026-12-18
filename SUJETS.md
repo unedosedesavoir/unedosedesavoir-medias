@@ -11,6 +11,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le bambou, champion de la croissance (près d'un mètre par jour pour certaines espèces)~~ (programmé le 2026-11-30)
 - ~~Les flamants roses naissent gris (couleur venue de l'alimentation)~~ (programmé le 2026-12-14)
 - ~~Les yeux des rennes passent du doré au bleu en hiver~~ (préparé pour le 2026-12-21)
+- ~~Le paresseux ne descend qu'une fois par semaine (besoins, papillons, algues)~~ (préparé pour le 2026-12-28)
 
 ## Mardi · Histoire insolite
 - ~~La tour Eiffel devait être démontée, sauvée par la radio~~ (programmé le 2026-12-01)
@@ -20,6 +21,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le vol de la Joconde en 1911, qui l'a rendue mondialement célèbre~~ (programmé le 2026-11-24)
 - ~~Le London Bridge vendu en 1968 et remonté en Arizona~~ (programmé le 2026-12-15)
 - ~~Le sapin de Noël : la plus ancienne mention écrite (Sélestat, 1521)~~ (préparé pour le 2026-12-22)
+- ~~Le 1er janvier fixé par l'édit de Roussillon (1564, appliqué en 1567)~~ (préparé pour le 2026-12-29)
 
 ## Mercredi · Corps humain
 - ~~Un bébé a près de 300 os, l'adulte 206~~ (brouillon le 2026-12-02)
@@ -29,6 +31,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Pourquoi a-t-on la chair de poule ?~~ (brouillon le 2026-12-09)
 - ~~Le cœur bat environ 100 000 fois par jour~~ (programmé le 2026-12-16)
 - ~~Les ongles des mains poussent deux fois plus vite que ceux des pieds~~ (préparé pour le 2026-12-23)
+- ~~On perd 50 à 100 cheveux par jour (sur environ 100 000)~~ (préparé pour le 2026-12-30)
 
 ## Jeudi · Sciences et espace
 - ~~La Lune s'éloigne de 3,8 cm par an~~ (brouillon le 2026-12-03)
@@ -38,6 +41,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Pourquoi le ciel est-il bleu ?~~ (programmé le 2026-11-26)
 - ~~Saturne, moins dense que l'eau~~ (programmé le 2026-12-17)
 - ~~Pourquoi les flocons de neige ont six branches~~ (préparé pour le 2026-12-24)
+- ~~La Terre au plus près du Soleil début janvier (périhélie)~~ (préparé pour le 2026-12-31)
 
 ## Vendredi · Origine des mots et expressions
 - ~~« Salaire » vient du sel (et la légende des soldats payés en sel)~~ (brouillon le 2026-12-04)
@@ -47,6 +51,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~« Avoir le cafard » (sens popularisé par Baudelaire)~~ (programmé le 2026-11-27)
 - ~~« Bistrot » et la légende des cosaques (hypothèses)~~ (programmé le 2026-12-18)
 - ~~D'où vient le mot « Noël » ? (natalis dies)~~ (préparé pour le 2026-12-25)
+- ~~D'où vient le mot « étrennes » ? (strena, Strenia)~~ (préparé pour le 2027-01-01)
 
 ## Samedi · Le monde
 - ~~La Réunion, record mondial de pluie en 24 heures (cyclone Denise, 1966)~~ (programmé le 2026-11-07)
@@ -56,6 +61,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le Vatican, plus petit pays du monde~~ (brouillon le 2026-12-05)
 - ~~L'Australie est plus large que la Lune~~ (brouillon le 2026-12-19)
 - ~~Le secrétariat du Père Noël (Libourne, 1962 ; La Réunion grande épistolière)~~ (préparé pour le 2026-12-26)
+- ~~Kiritimati, premier lieu habité à fêter le Nouvel An~~ (préparé pour le 2027-01-02)
 
 ## Dimanche · Vrai ou faux
 - ~~« On n'utilise que 10 % de notre cerveau »~~ (brouillon le 2026-12-06)
@@ -65,6 +71,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~« Les chauves-souris sont aveugles »~~ (brouillon le 2026-12-13)
 - ~~« Le sang est bleu dans les veines »~~ (brouillon le 2026-12-20)
 - ~~« Le sucre rend les enfants surexcités »~~ (préparé pour le 2026-12-27)
+- ~~« On perd la plupart de sa chaleur par la tête »~~ (préparé pour le 2027-01-03)
 
 ## Historique
 
@@ -115,10 +122,17 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2026-12-18 | vendredi | « Bistrot » vient-il du russe ? (hypothèses) | Buffer, Reel + TikTok programmés, voix Chatterbox |
 | 2026-12-19 | samedi | L'Australie est plus large que la Lune | Buffer, BROUILLONS datés (limite de 10 programmés), voix Chatterbox |
 | 2026-12-20 | dimanche | « Le sang est bleu dans les veines » (FAUX) | Buffer, BROUILLONS datés (limite de 10 programmés), voix Chatterbox |
-| 2026-12-21 | lundi | Les yeux des rennes changent de couleur | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-22 | mardi | Le sapin de Noël né en Alsace (Sélestat, 1521) | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-23 | mercredi | Les ongles poussent à deux vitesses | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-24 | jeudi | Pourquoi les flocons ont six branches | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-25 | vendredi | D'où vient le mot « Noël » ? | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-26 | samedi | Qui répond aux lettres au Père Noël ? | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
-| 2026-12-27 | dimanche | « Le sucre rend les enfants surexcités » (FAUX) | Buffer : NON programmé (push GitHub impossible le 11/12, vidéos prêtes en local), voix Chatterbox |
+| 2026-12-21 | lundi | Les yeux des rennes changent de couleur | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-22 | mardi | Le sapin de Noël né en Alsace (Sélestat, 1521) | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-23 | mercredi | Les ongles poussent à deux vitesses | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-24 | jeudi | Pourquoi les flocons ont six branches | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-25 | vendredi | D'où vient le mot « Noël » ? | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-26 | samedi | Qui répond aux lettres au Père Noël ? | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-27 | dimanche | « Le sucre rend les enfants surexcités » (FAUX) | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
+| 2026-12-28 | lundi | Le paresseux ne descend qu'une fois par semaine | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2026-12-29 | mardi | Le 1er janvier et l'édit de Roussillon (1564) | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2026-12-30 | mercredi | Perdre 50 à 100 cheveux par jour, c'est normal | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2026-12-31 | jeudi | En janvier, la Terre est au plus près du Soleil | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2027-01-01 | vendredi | D'où vient le mot « étrennes » ? | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2027-01-02 | samedi | Kiritimati, premier à fêter le Nouvel An | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2027-01-03 | dimanche | « On perd la plupart de sa chaleur par la tête » (FAUX) | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
