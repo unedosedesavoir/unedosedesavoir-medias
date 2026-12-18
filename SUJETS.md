@@ -129,10 +129,10 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2026-12-25 | vendredi | D'où vient le mot « Noël » ? | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
 | 2026-12-26 | samedi | Qui répond aux lettres au Père Noël ? | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
 | 2026-12-27 | dimanche | « Le sucre rend les enfants surexcités » (FAUX) | Buffer, Reel + TikTok programmés (constaté le 18/12), voix Chatterbox |
-| 2026-12-28 | lundi | Le paresseux ne descend qu'une fois par semaine | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2026-12-29 | mardi | Le 1er janvier et l'édit de Roussillon (1564) | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2026-12-30 | mercredi | Perdre 50 à 100 cheveux par jour, c'est normal | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2026-12-31 | jeudi | En janvier, la Terre est au plus près du Soleil | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2027-01-01 | vendredi | D'où vient le mot « étrennes » ? | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2027-01-02 | samedi | Kiritimati, premier à fêter le Nouvel An | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
-| 2027-01-03 | dimanche | « On perd la plupart de sa chaleur par la tête » (FAUX) | JSON prêts ; vidéos NON faites (ComfyUI injoignable le 18/12), rien dans Buffer |
+| 2026-12-28 | lundi | Le paresseux ne descend qu'une fois par semaine | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2026-12-29 | mardi | Le 1er janvier et l'édit de Roussillon (1564) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2026-12-30 | mercredi | Perdre 50 à 100 cheveux par jour, c'est normal | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2026-12-31 | jeudi | En janvier, la Terre est au plus près du Soleil | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2027-01-01 | vendredi | D'où vient le mot « étrennes » ? | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2027-01-02 | samedi | Kiritimati, premier à fêter le Nouvel An | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
+| 2027-01-03 | dimanche | « On perd la plupart de sa chaleur par la tête » (FAUX) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
