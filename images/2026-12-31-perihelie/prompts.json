@@ -3,10 +3,10 @@
   "jobs": [
     {
       "file": "01-couverture.png",
-      "prompt": "Flat vector editorial illustration of planet Earth on an elliptical orbit close to a large glowing sun in deep space. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of planet Earth without any ring, a small blue globe close to a large glowing sun, a thin dotted elliptical orbit line around the sun, deep space. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 880,
-      "seed": 869160008
+      "seed": 4411
     },
     {
       "file": "02.png",
@@ -17,10 +17,10 @@
     },
     {
       "file": "03.png",
-      "prompt": "Flat vector editorial illustration of two positions of Earth on an elongated dotted orbit around the sun, one near and one far. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of one large glowing sun in the center of an elongated dotted elliptical orbit, a single small planet Earth on the orbit near the sun, deep space. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 592,
-      "seed": 86598818
+      "seed": 4412
     },
     {
       "file": "04.png",

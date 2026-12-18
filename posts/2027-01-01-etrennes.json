@@ -14,8 +14,9 @@
       "title": "Un mot latin",
       "p1": "« Étrennes » vient du latin strena.",
       "p2": "Ce mot a d'abord désigné un présage.",
-      "scene": "an ancient Roman oil lamp and a rolled scroll on a marble table",
-      "image": "02.png"
+      "scene": "an ancient Roman terracotta oil lamp with a small flame next to a rolled parchment scroll on a marble table",
+      "image": "02.png",
+      "seed": 4413
     },
     {
       "big": "Strenia",
@@ -38,8 +39,9 @@
       "title": "Des rameaux aux étrennes",
       "p1": "Les strenae sont devenues des cadeaux pour souhaiter une bonne année.",
       "p2": "Souvent de l'argent… comme nos étrennes !",
-      "scene": "ancient Roman coins spilling next to a wrapped present",
-      "image": "05.png"
+      "scene": "a small pile of plain round bronze coins with blank smooth faces next to a wrapped gift box with a ribbon",
+      "image": "05.png",
+      "seed": 4414
     }
   ],
   "cta": {

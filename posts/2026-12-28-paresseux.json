@@ -14,8 +14,9 @@
       "title": "Une sortie par semaine",
       "p1": "Le paresseux à trois doigts ne quitte son arbre qu'environ une fois par semaine.",
       "p2": "Pour faire ses besoins, au sol.",
-      "scene": "a three-toed sloth slowly climbing down a tall tree trunk toward the forest floor",
-      "image": "02.png"
+      "scene": "a single three-toed sloth climbing down alone along a tall vertical tree trunk toward the forest floor, head pointing down",
+      "image": "02.png",
+      "seed": 7281
     },
     {
       "big": "Au sol",

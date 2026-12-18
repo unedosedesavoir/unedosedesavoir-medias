@@ -5,8 +5,9 @@
   "cover": {
     "title": "En janvier, la Terre frôle le Soleil",
     "subtitle": "Et pourtant, c'est l'hiver en métropole",
-    "scene": "planet Earth on an elliptical orbit close to a large glowing sun in deep space",
-    "image": "01-couverture.png"
+    "scene": "planet Earth without any ring, a small blue globe close to a large glowing sun, a thin dotted elliptical orbit line around the sun, deep space",
+    "image": "01-couverture.png",
+    "seed": 4411
   },
   "slides": [
     {
@@ -22,8 +23,9 @@
       "title": "Au plus près",
       "p1": "Ce jour-là, environ 147 millions de km nous sépareront du Soleil.",
       "p2": "Début juillet, ce sera environ 152 millions.",
-      "scene": "two positions of Earth on an elongated dotted orbit around the sun, one near and one far",
-      "image": "03.png"
+      "scene": "one large glowing sun in the center of an elongated dotted elliptical orbit, a single small planet Earth on the orbit near the sun, deep space",
+      "image": "03.png",
+      "seed": 4412
     },
     {
       "big": "23°",

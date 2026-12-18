@@ -30,8 +30,9 @@
       "title": "Une longue pousse",
       "p1": "Un cheveu pousse pendant des années, souvent 2 à 8 ans.",
       "p2": "Puis il se met au repos et finit par tomber.",
-      "scene": "cross-section of skin showing a single hair growing from its follicle, simple scientific style, no letters",
-      "image": "04.png"
+      "scene": "a long flowing lock of dark wavy hair lying next to an hourglass",
+      "image": "04.png",
+      "seed": 4417
     },
     {
       "big": "Repousse",

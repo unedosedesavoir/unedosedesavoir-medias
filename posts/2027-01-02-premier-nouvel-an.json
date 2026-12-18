@@ -22,8 +22,9 @@
       "title": "Une ligne déplacée",
       "p1": "En 1995, Kiribati a déplacé la ligne de changement de date.",
       "p2": "Pour que tout le pays vive le même jour.",
-      "scene": "a globe showing the Pacific Ocean crossed by a zigzag dotted line, no letters",
-      "image": "03.png"
+      "scene": "a dotted zigzag line running down the middle of a calm ocean between two small tropical islands, the left island under a bright sun, the right island under a night sky with a crescent moon",
+      "image": "03.png",
+      "seed": 4415
     },
     {
       "big": "14 h",
