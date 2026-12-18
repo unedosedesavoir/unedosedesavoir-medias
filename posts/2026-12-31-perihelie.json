@@ -1,0 +1,94 @@
+{
+  "pillar": "jeudi",
+  "slug": "2026-12-31-perihelie",
+  "date": "2026-12-31",
+  "cover": {
+    "title": "En janvier, la Terre frôle le Soleil",
+    "subtitle": "Et pourtant, c'est l'hiver en métropole",
+    "scene": "planet Earth on an elliptical orbit close to a large glowing sun in deep space",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "3 janv.",
+      "title": "Le périhélie",
+      "p1": "Le 3 janvier 2027, la Terre passera au plus près du Soleil.",
+      "p2": "Ce point s'appelle le périhélie.",
+      "scene": "planet Earth near a big glowing sun with a dotted elliptical orbit line",
+      "image": "02.png"
+    },
+    {
+      "big": "147 M km",
+      "title": "Au plus près",
+      "p1": "Ce jour-là, environ 147 millions de km nous sépareront du Soleil.",
+      "p2": "Début juillet, ce sera environ 152 millions.",
+      "scene": "two positions of Earth on an elongated dotted orbit around the sun, one near and one far",
+      "image": "03.png"
+    },
+    {
+      "big": "23°",
+      "title": "Les saisons ? L'inclinaison",
+      "p1": "Les saisons ne viennent pas de la distance au Soleil.",
+      "p2": "Elles viennent de l'inclinaison de l'axe de la Terre.",
+      "scene": "the Earth tilted on its axis with sunlight rays arriving from the side",
+      "image": "04.png"
+    },
+    {
+      "big": "Été",
+      "title": "Hiver au Nord, été au Sud",
+      "p1": "En janvier, c'est l'hiver dans l'hémisphère Nord.",
+      "p2": "Et l'été à La Réunion, dans l'hémisphère Sud.",
+      "scene": "split scene, a snowy village with pine trees on the left and a tropical beach with palm trees on the right",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "En janvier, la Terre est au plus près du Soleil ☀️\nEt pourtant c'est l'hiver en métropole : les saisons viennent de l'inclinaison de la Terre.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "espace",
+    "astronomie",
+    "terre",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "En janvier, la Terre est au plus près du Soleil (et pourtant il fait froid)",
+  "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+  ],
+  "voix": [
+    {
+      "say": "En janvier, la Terre est au plus près du Soleil. Et pourtant, il fait froid en métropole !",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Le trois janvier deux mille vingt-sept, la Terre passera à son point le plus proche du Soleil : le périhélie.",
+      "sub": "Le 3 janvier 2027, la Terre passera à son point le plus proche du Soleil : le périhélie.",
+      "image": "02.png",
+      "big": "3 janvier"
+    },
+    {
+      "say": "Environ cent quarante-sept millions de kilomètres, contre cent cinquante-deux millions début juillet.",
+      "sub": "Environ 147 millions de km, contre 152 millions début juillet.",
+      "image": "03.png",
+      "big": "147 M km"
+    },
+    {
+      "say": "Car les saisons ne viennent pas de la distance, mais de l'inclinaison de l'axe de la Terre.",
+      "image": "04.png"
+    },
+    {
+      "say": "Résultat : en janvier, c'est l'hiver dans l'hémisphère Nord, et l'été à La Réunion !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

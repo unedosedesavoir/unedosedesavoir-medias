@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-03-chaleur-tete",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a cozy knitted winter hat with a pompom on a snowy wooden bench. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 281977882
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a knitted hat and scarf next to a simple thermometer on a table. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 395500171
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a closed old field survival manual book with a compass on a camping table, no letters. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 191116829
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a faceless generic human silhouette in a coat with soft warm glow lines radiating from the whole body. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 739312062
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of winter clothes neatly laid out: hat, scarf, gloves and coat. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 279771944
+    }
+  ]
+}

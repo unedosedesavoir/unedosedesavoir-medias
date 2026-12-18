@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-01-etrennes",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of small wrapped gifts next to green leafy branches on a marble table, ancient Roman atmosphere. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 768348374
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an ancient Roman oil lamp and a rolled scroll on a marble table. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 48406770
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a sacred grove of trees around a small ancient Roman temple. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 977978980
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of leafy green branches carried in a procession of silhouettes toward a hilltop citadel. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 951101383
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of ancient Roman coins spilling next to a wrapped present. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 626041169
+    }
+  ]
+}

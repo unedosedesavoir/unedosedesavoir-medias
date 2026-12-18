@@ -1,0 +1,92 @@
+{
+  "pillar": "lundi",
+  "slug": "2026-12-28-paresseux",
+  "date": "2026-12-28",
+  "cover": {
+    "title": "Le paresseux descend une fois par semaine",
+    "subtitle": "Pour une raison bien précise",
+    "scene": "a cute three-toed sloth hanging from a tropical tree branch in a lush rainforest",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "7 jours",
+      "title": "Une sortie par semaine",
+      "p1": "Le paresseux à trois doigts ne quitte son arbre qu'environ une fois par semaine.",
+      "p2": "Pour faire ses besoins, au sol.",
+      "scene": "a three-toed sloth slowly climbing down a tall tree trunk toward the forest floor",
+      "image": "02.png"
+    },
+    {
+      "big": "Au sol",
+      "title": "Un vrai rituel",
+      "p1": "Il creuse un petit trou avec sa queue et s'y soulage.",
+      "p2": "Puis il le recouvre de feuilles.",
+      "scene": "a sloth sitting at the base of a tree next to a small hole half covered with fallen leaves",
+      "image": "03.png"
+    },
+    {
+      "big": "Papillons",
+      "title": "Des colocataires ailés",
+      "p1": "Des papillons de nuit vivent dans sa fourrure.",
+      "p2": "Ils pondent dans ses crottes, dont leurs larves se nourrissent.",
+      "scene": "several small brown moths resting in the shaggy fur of a sloth, close-up",
+      "image": "04.png"
+    },
+    {
+      "big": "Vert",
+      "title": "Une fourrure qui verdit",
+      "p1": "Des algues poussent dans son pelage.",
+      "p2": "Elles lui donnent une teinte verte : un bon camouflage.",
+      "scene": "a greenish sloth almost hidden among green leaves in the rainforest canopy",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le paresseux ne descend de son arbre qu'environ une fois par semaine 🦥\nUne expédition risquée… pour faire ses besoins.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "animaux",
+    "nature",
+    "paresseux",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Pourquoi le paresseux ne descend de son arbre qu'une fois par semaine",
+  "sources": [
+    "https://www.smithsonianmag.com/science-nature/what-drives-a-sloths-ritualistic-trek-to-poop-180949419/",
+    "https://www.nationalgeographic.com/science/article/can-moths-explain-why-sloths-poo-on-the-ground",
+    "https://www.livescience.com/42744-why-sloths-leave-trees-to-poop.html"
+  ],
+  "voix": [
+    {
+      "say": "Pourquoi le paresseux ne descend-il de son arbre qu'une fois par semaine ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Le paresseux à trois doigts ne quitte son arbre qu'environ une fois par semaine, pour faire ses besoins.",
+      "image": "02.png",
+      "big": "7 jours"
+    },
+    {
+      "say": "Au sol, il creuse un petit trou avec sa queue, s'y soulage, puis le recouvre de feuilles.",
+      "image": "03.png"
+    },
+    {
+      "say": "Des papillons de nuit qui vivent dans sa fourrure pondent dans ses crottes, et leurs larves s'en nourrissent.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et des algues poussent dans son pelage : elles lui donnent une teinte verte, un camouflage bien utile.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

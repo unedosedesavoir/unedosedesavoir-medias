@@ -1,0 +1,94 @@
+{
+  "pillar": "dimanche",
+  "slug": "2027-01-03-chaleur-tete",
+  "date": "2027-01-03",
+  "cover": {
+    "title": "« On perd la plupart de sa chaleur par la tête »",
+    "subtitle": "Vrai ou faux ?",
+    "scene": "a cozy knitted winter hat with a pompom on a snowy wooden bench",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "FAUX",
+      "title": "Une idée reçue tenace",
+      "p1": "La tête ne laisse pas filer l'essentiel de la chaleur du corps.",
+      "p2": "Des médecins l'ont démontée dans le BMJ en 2008.",
+      "scene": "a knitted hat and scarf next to a simple thermometer on a table",
+      "image": "02.png"
+    },
+    {
+      "big": "40 %",
+      "title": "D'où vient le mythe ?",
+      "p1": "Un manuel de survie de l'armée américaine annonçait 40 à 45 %.",
+      "p2": "Un chiffre sans fondement.",
+      "scene": "a closed old field survival manual book with a compass on a camping table, no letters",
+      "image": "03.png"
+    },
+    {
+      "big": "Peau",
+      "title": "Tout dépend de la surface",
+      "p1": "La chaleur s'échappe à proportion de la peau exposée.",
+      "p2": "La tête n'a rien de spécial.",
+      "scene": "a faceless generic human silhouette in a coat with soft warm glow lines radiating from the whole body",
+      "image": "04.png"
+    },
+    {
+      "big": "Bonnet",
+      "title": "Alors, le bonnet ?",
+      "p1": "Il protège bien, comme n'importe quel vêtement.",
+      "p2": "Mais couvrez aussi le reste !",
+      "scene": "winter clothes neatly laid out: hat, scarf, gloves and coat",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Non, on ne perd pas la plupart de sa chaleur par la tête 🧣\nLa chaleur s'échappe par toute peau découverte.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "vraioufaux",
+    "ideerecue",
+    "corpshumain",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Vrai ou faux : on perd la plupart de sa chaleur par la tête ?",
+  "sources": [
+    "https://www.npr.org/2008/12/24/98453682/scientists-shed-light-on-festive-medical-myths",
+    "https://www.scientificamerican.com/blog/news-blog/dont-be-fooled-six-holiday-health-m-2008-12-18/",
+    "https://www.inkl.com/news/scientists-debunk-the-myth-that-you-lose-most-heat-through-your-head"
+  ],
+  "voix": [
+    {
+      "say": "Vrai ou faux : on perd la plupart de sa chaleur par la tête ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Faux ! La tête ne laisse pas filer l'essentiel de la chaleur du corps.",
+      "image": "02.png",
+      "big": "FAUX"
+    },
+    {
+      "say": "Le mythe viendrait d'un manuel de survie de l'armée américaine, qui annonçait quarante à quarante-cinq pour cent.",
+      "sub": "Le mythe viendrait d'un manuel de survie de l'armée américaine, qui annonçait 40 à 45 %.",
+      "image": "03.png",
+      "big": "40 %"
+    },
+    {
+      "say": "En réalité, la chaleur s'échappe à proportion de la peau exposée : la tête n'a rien de spécial.",
+      "image": "04.png"
+    },
+    {
+      "say": "Alors gardez le bonnet, mais couvrez aussi le reste !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-02-premier-nouvel-an",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a small tropical Pacific atoll with palm trees under colorful fireworks at night. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 903083336
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of aerial view of a ring-shaped coral atoll in a turquoise ocean. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 864250712
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a globe showing the Pacific Ocean crossed by a zigzag dotted line, no letters. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 149524942
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a sunny tropical island with a volcano and green mountains under a bright afternoon sky. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 672165997
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a quiet Pacific island beach at night with a few small fireworks on the horizon. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 917662459
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-28-paresseux",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a cute three-toed sloth hanging from a tropical tree branch in a lush rainforest. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 102858238
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a three-toed sloth slowly climbing down a tall tree trunk toward the forest floor. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 227531402
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a sloth sitting at the base of a tree next to a small hole half covered with fallen leaves. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 76982812
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of several small brown moths resting in the shaggy fur of a sloth, close-up. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 688102847
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a greenish sloth almost hidden among green leaves in the rainforest canopy. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 577364777
+    }
+  ]
+}

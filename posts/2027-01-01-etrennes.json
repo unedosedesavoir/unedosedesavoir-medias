@@ -1,0 +1,95 @@
+{
+  "pillar": "vendredi",
+  "slug": "2027-01-01-etrennes",
+  "date": "2027-01-01",
+  "cover": {
+    "title": "D'où vient le mot « étrennes » ?",
+    "subtitle": "Un cadeau venu de la Rome antique",
+    "scene": "small wrapped gifts next to green leafy branches on a marble table, ancient Roman atmosphere",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Strena",
+      "title": "Un mot latin",
+      "p1": "« Étrennes » vient du latin strena.",
+      "p2": "Ce mot a d'abord désigné un présage.",
+      "scene": "an ancient Roman oil lamp and a rolled scroll on a marble table",
+      "image": "02.png"
+    },
+    {
+      "big": "Strenia",
+      "title": "Une déesse du Nouvel An",
+      "p1": "À Rome, Strenia avait un bois sacré.",
+      "p2": "Les Romains rattachaient strena à son nom.",
+      "scene": "a sacred grove of trees around a small ancient Roman temple",
+      "image": "03.png"
+    },
+    {
+      "big": "Rameaux",
+      "title": "Des branches porte-bonheur",
+      "p1": "Le 1er janvier, on portait des rameaux de son bois en procession.",
+      "p2": "La légende attribue la coutume au roi Titus Tatius.",
+      "scene": "leafy green branches carried in a procession of silhouettes toward a hilltop citadel",
+      "image": "04.png"
+    },
+    {
+      "big": "Cadeaux",
+      "title": "Des rameaux aux étrennes",
+      "p1": "Les strenae sont devenues des cadeaux pour souhaiter une bonne année.",
+      "p2": "Souvent de l'argent… comme nos étrennes !",
+      "scene": "ancient Roman coins spilling next to a wrapped present",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Bonne année ! 🎁 Mais d'où vient le mot « étrennes » ?\nDu latin strena, un présage… et d'une déesse romaine du Nouvel An.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "etymologie",
+    "languefrancaise",
+    "motsfrancais",
+    "bonneannee",
+    "apprendre"
+  ],
+  "tiktok_title": "D'où vient le mot « étrennes » ? Bonne année !",
+  "sources": [
+    "https://dictionnaire-academie.fr/article/DNP0695",
+    "https://en.wikipedia.org/wiki/Strenua"
+  ],
+  "voix": [
+    {
+      "say": "Bonne année ! Mais d'où vient le mot étrennes ?",
+      "sub": "Bonne année ! Mais d'où vient le mot « étrennes » ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Il vient du latin strèna, qui désignait d'abord un présage.",
+      "sub": "Il vient du latin strena, qui désignait d'abord un présage.",
+      "image": "02.png",
+      "big": "Strena"
+    },
+    {
+      "say": "Les Romains le rattachaient à Strénia, une déesse du Nouvel An qui avait un bois sacré.",
+      "sub": "Les Romains le rattachaient à Strenia, une déesse du Nouvel An qui avait un bois sacré.",
+      "image": "03.png"
+    },
+    {
+      "say": "Selon la légende, le roi Titus Tatius y prit des rameaux comme porte-bonheur pour l'année nouvelle.",
+      "image": "04.png"
+    },
+    {
+      "say": "Ces strènes sont devenues des cadeaux du premier janvier, souvent de l'argent, comme nos étrennes !",
+      "sub": "Ces strenae sont devenues des cadeaux du 1er janvier, souvent de l'argent, comme nos étrennes !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

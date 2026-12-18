@@ -1,0 +1,97 @@
+{
+  "pillar": "mercredi",
+  "slug": "2026-12-30-cheveux",
+  "date": "2026-12-30",
+  "cover": {
+    "title": "Vous perdez jusqu'à 100 cheveux par jour",
+    "subtitle": "Et c'est tout à fait normal",
+    "scene": "a faceless stylized head silhouette with flowing hair, a few single strands gently falling",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "100 000",
+      "title": "Une chevelure fournie",
+      "p1": "Un crâne compte environ 100 000 cheveux.",
+      "p2": "Le plus souvent entre 80 000 et 120 000.",
+      "scene": "a faceless head silhouette seen from behind with thick wavy hair",
+      "image": "02.png"
+    },
+    {
+      "big": "50 à 100",
+      "title": "Une chute quotidienne",
+      "p1": "On en perd chaque jour 50 à 100, parfois un peu plus.",
+      "p2": "Pour les dermatologues, c'est normal.",
+      "scene": "a wooden comb with a few loose hairs lying on a folded towel",
+      "image": "03.png"
+    },
+    {
+      "big": "2 à 8 ans",
+      "title": "Une longue pousse",
+      "p1": "Un cheveu pousse pendant des années, souvent 2 à 8 ans.",
+      "p2": "Puis il se met au repos et finit par tomber.",
+      "scene": "cross-section of skin showing a single hair growing from its follicle, simple scientific style, no letters",
+      "image": "04.png"
+    },
+    {
+      "big": "Repousse",
+      "title": "Un cycle sans fin",
+      "p1": "Le follicule se remet ensuite à fabriquer un nouveau cheveu.",
+      "p2": "La chute fait partie du cycle.",
+      "scene": "cross-section of skin with a new young hair sprouting from a follicle beside an old hair falling out, no letters",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Perdre 50 à 100 cheveux par jour, c'est normal 💇\nSur environ 100 000, chacun finit par tomber… et repousser.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "corpshumain",
+    "sante",
+    "cheveux",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Vous perdez jusqu'à 100 cheveux par jour, et c'est normal",
+  "sources": [
+    "https://health.clevelandclinic.org/how-much-hair-loss-is-normal",
+    "https://www.medicalnewstoday.com/articles/327188.php"
+  ],
+  "voix": [
+    {
+      "say": "Vous perdez jusqu'à cent cheveux par jour, et c'est normal.",
+      "sub": "Vous perdez jusqu'à 100 cheveux par jour, et c'est normal.",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Votre crâne compte environ cent mille cheveux.",
+      "sub": "Votre crâne compte environ 100 000 cheveux.",
+      "image": "02.png",
+      "big": "100 000"
+    },
+    {
+      "say": "Chaque jour, vous en perdez cinquante à cent : pour les dermatologues, c'est tout à fait normal.",
+      "sub": "Chaque jour, vous en perdez 50 à 100 : pour les dermatologues, c'est tout à fait normal.",
+      "image": "03.png",
+      "big": "50 à 100"
+    },
+    {
+      "say": "Car chaque cheveu pousse pendant des années, souvent deux à huit ans, puis se repose et tombe.",
+      "sub": "Car chaque cheveu pousse pendant des années, souvent 2 à 8 ans, puis se repose et tombe.",
+      "image": "04.png",
+      "big": "2 à 8 ans"
+    },
+    {
+      "say": "Ensuite, le même follicule se remet à fabriquer un nouveau cheveu.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

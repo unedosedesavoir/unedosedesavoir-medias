@@ -1,0 +1,97 @@
+{
+  "pillar": "mardi",
+  "slug": "2026-12-29-edit-roussillon",
+  "date": "2026-12-29",
+  "cover": {
+    "title": "Le 1er janvier n'a pas toujours été le Nouvel An",
+    "subtitle": "En France, c'est un roi qui l'a fixé",
+    "scene": "an old parchment calendar page with a quill pen and a red wax seal on a wooden desk",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Pâques",
+      "title": "Une année à dates multiples",
+      "p1": "Selon les régions, l'année commençait à Noël, en mars ou à Pâques.",
+      "p2": "De quoi s'y perdre pour dater un contrat !",
+      "scene": "several different old paper calendars and scrolls scattered on a wooden table, Renaissance style",
+      "image": "02.png"
+    },
+    {
+      "big": "1564",
+      "title": "L'édit de Roussillon",
+      "p1": "En 1564, le roi Charles IX signe un édit à Roussillon, en Dauphiné.",
+      "p2": "Article 39 : l'année commencera le 1er janvier.",
+      "scene": "a Renaissance castle on a green hill in southern France under a warm sky",
+      "image": "03.png"
+    },
+    {
+      "big": "1567",
+      "title": "Un changement progressif",
+      "p1": "La règle ne s'applique vraiment qu'à partir de 1567.",
+      "p2": "Pour tous les actes, officiels comme privés.",
+      "scene": "a stack of old sealed documents and contracts with wax seals and ribbons",
+      "image": "04.png"
+    },
+    {
+      "big": "1er janvier",
+      "title": "Une date toujours fêtée",
+      "p1": "Depuis, en France, l'année commence le 1er janvier.",
+      "p2": "Pensez-y en levant votre verre !",
+      "scene": "colorful fireworks above old French rooftops at night",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le 1er janvier n'a pas toujours été le jour de l'An 🎆\nEn France, c'est l'édit de Roussillon (1564) qui l'a fixé.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "histoire",
+    "nouvelan",
+    "anecdote",
+    "patrimoine",
+    "apprendre"
+  ],
+  "tiktok_title": "Le 1er janvier n'a pas toujours été le jour de l'An en France",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Edict_of_Roussillon",
+    "https://fr.vikidia.org/wiki/Jour_de_l%27an",
+    "https://www.imcce.fr/newsletter/docs/Edit_Roussillon.pdf"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que le premier janvier n'a pas toujours été le jour de l'An ?",
+      "sub": "Saviez-vous que le 1er janvier n'a pas toujours été le jour de l'An ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Autrefois, selon les régions de France, l'année commençait à Noël, en mars ou à Pâques.",
+      "image": "02.png"
+    },
+    {
+      "say": "En mille cinq cent soixante-quatre, le roi Charles neuf signe l'édit de Roussillon : l'année commencera le premier janvier.",
+      "sub": "En 1564, le roi Charles IX signe l'édit de Roussillon : l'année commencera le 1er janvier.",
+      "image": "03.png",
+      "big": "1564"
+    },
+    {
+      "say": "La règle s'applique vraiment à partir de mille cinq cent soixante-sept, pour tous les actes officiels et privés.",
+      "sub": "La règle s'applique vraiment à partir de 1567, pour tous les actes officiels et privés.",
+      "image": "04.png",
+      "big": "1567"
+    },
+    {
+      "say": "Depuis, en France, c'est bien le premier janvier que l'on fête la nouvelle année.",
+      "sub": "Depuis, en France, c'est bien le 1er janvier que l'on fête la nouvelle année.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

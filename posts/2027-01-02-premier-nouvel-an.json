@@ -1,0 +1,98 @@
+{
+  "pillar": "samedi",
+  "slug": "2027-01-02-premier-nouvel-an",
+  "date": "2027-01-02",
+  "cover": {
+    "title": "Le premier endroit à fêter le Nouvel An",
+    "subtitle": "Dix heures avant La Réunion",
+    "scene": "a small tropical Pacific atoll with palm trees under colorful fireworks at night",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "UTC+14",
+      "title": "Kiritimati, en tête",
+      "p1": "L'atoll de Kiritimati, à Kiribati, vit à l'heure UTC+14.",
+      "p2": "C'est le premier lieu habité à passer au 1er janvier.",
+      "scene": "aerial view of a ring-shaped coral atoll in a turquoise ocean",
+      "image": "02.png"
+    },
+    {
+      "big": "1995",
+      "title": "Une ligne déplacée",
+      "p1": "En 1995, Kiribati a déplacé la ligne de changement de date.",
+      "p2": "Pour que tout le pays vive le même jour.",
+      "scene": "a globe showing the Pacific Ocean crossed by a zigzag dotted line, no letters",
+      "image": "03.png"
+    },
+    {
+      "big": "14 h",
+      "title": "Et à La Réunion ?",
+      "p1": "Quand minuit sonne à Kiritimati, il n'est que 14 h le 31 décembre à La Réunion.",
+      "p2": "Encore 10 heures à attendre !",
+      "scene": "a sunny tropical island with a volcano and green mountains under a bright afternoon sky",
+      "image": "04.png"
+    },
+    {
+      "big": "25 h",
+      "title": "Les derniers à trinquer",
+      "p1": "Les Samoa américaines et Niue passent au Nouvel An en dernier.",
+      "p2": "Environ 25 heures après Kiritimati !",
+      "scene": "a quiet Pacific island beach at night with a few small fireworks on the horizon",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous le saviez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le premier lieu habité à fêter le Nouvel An ? Kiritimati, dans le Pacifique 🎆\nQuand minuit y sonne, il n'est que 14 h à La Réunion.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "monde",
+    "geographie",
+    "nouvelan",
+    "lareunion",
+    "974"
+  ],
+  "tiktok_title": "Le premier endroit au monde à fêter le Nouvel An",
+  "sources": [
+    "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+    "https://timeanddate.com/time/zone/kiribati"
+  ],
+  "voix": [
+    {
+      "say": "Quel est le premier endroit au monde à fêter le Nouvel An ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "C'est l'atoll de Kiritimati, à Kiribati, qui vit à l'heure UTC plus quatorze.",
+      "sub": "C'est l'atoll de Kiritimati, à Kiribati, qui vit à l'heure UTC+14.",
+      "image": "02.png",
+      "big": "UTC+14"
+    },
+    {
+      "say": "En mille neuf cent quatre-vingt-quinze, Kiribati a déplacé la ligne de changement de date pour que tout le pays vive le même jour.",
+      "sub": "En 1995, Kiribati a déplacé la ligne de changement de date pour que tout le pays vive le même jour.",
+      "image": "03.png",
+      "big": "1995"
+    },
+    {
+      "say": "Quand minuit sonne à Kiritimati, il n'est que quatorze heures le trente et un décembre à La Réunion.",
+      "sub": "Quand minuit sonne à Kiritimati, il n'est que 14 h le 31 décembre à La Réunion.",
+      "image": "04.png",
+      "big": "14 h"
+    },
+    {
+      "say": "Et les Samoa américaines passent au Nouvel An en dernier, environ vingt-cinq heures plus tard !",
+      "sub": "Et les Samoa américaines passent au Nouvel An en dernier, environ 25 heures plus tard !",
+      "image": "05.png",
+      "big": "25 h"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

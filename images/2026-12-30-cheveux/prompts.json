@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-30-cheveux",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a faceless stylized head silhouette with flowing hair, a few single strands gently falling. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 931088232
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a faceless head silhouette seen from behind with thick wavy hair. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 145095496
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a wooden comb with a few loose hairs lying on a folded towel. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 141375454
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of cross-section of skin showing a single hair growing from its follicle, simple scientific style, no letters. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 787873917
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of cross-section of skin with a new young hair sprouting from a follicle beside an old hair falling out, no letters. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 529259243
+    }
+  ]
+}
