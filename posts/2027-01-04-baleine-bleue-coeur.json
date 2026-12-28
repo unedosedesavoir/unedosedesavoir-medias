@@ -5,8 +5,9 @@
   "cover": {
     "title": "Le cœur géant de la baleine bleue",
     "subtitle": "Il peut battre 2 fois par minute",
-    "scene": "a huge blue whale swimming gracefully in the deep blue ocean, sun rays from the surface",
-    "image": "01-couverture.png"
+    "scene": "a very long slender streamlined blue whale, mottled blue-grey skin, small short pectoral fins, tiny dorsal fin far back, swimming in deep blue ocean with sun rays from the surface",
+    "image": "01-couverture.png",
+    "seed": 7101
   },
   "slides": [
     {
@@ -22,8 +23,9 @@
       "title": "Un cœur hors norme",
       "p1": "Le cœur d'une baleine bleue échouée pesait environ 180 kg.",
       "p2": "La taille d'une voiturette de golf.",
-      "scene": "a large stylized anatomical whale heart shape floating in blue water next to a tiny golf cart for scale",
-      "image": "03.png"
+      "scene": "a big red stylized heart shape next to a small white golf cart of the same size, on a plain light background",
+      "image": "03.png",
+      "seed": 7102
     },
     {
       "big": "2",

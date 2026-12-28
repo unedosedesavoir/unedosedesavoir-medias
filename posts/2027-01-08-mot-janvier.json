@@ -30,8 +30,9 @@
       "title": "Deux visages",
       "p1": "Il était représenté avec deux visages opposés.",
       "p2": "L'un vers le passé, l'autre vers l'avenir.",
-      "scene": "an ancient bronze Roman coin showing a simple stylized double profile head looking left and right, flat graphic",
-      "image": "04.png"
+      "scene": "an ancient bronze Roman coin showing a stylized marble head with two faces joined at the back of the head, one profile looking left and one profile looking right, symmetrical, flat graphic",
+      "image": "04.png",
+      "seed": 7105
     },
     {
       "big": "Guerre",

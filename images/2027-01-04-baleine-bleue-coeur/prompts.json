@@ -3,10 +3,10 @@
   "jobs": [
     {
       "file": "01-couverture.png",
-      "prompt": "Flat vector editorial illustration of a huge blue whale swimming gracefully in the deep blue ocean, sun rays from the surface. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of a very long slender streamlined blue whale, mottled blue-grey skin, small short pectoral fins, tiny dorsal fin far back, swimming in deep blue ocean with sun rays from the surface. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 880,
-      "seed": 97442412
+      "seed": 7101
     },
     {
       "file": "02.png",
@@ -17,10 +17,10 @@
     },
     {
       "file": "03.png",
-      "prompt": "Flat vector editorial illustration of a large stylized anatomical whale heart shape floating in blue water next to a tiny golf cart for scale. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of a big red stylized heart shape next to a small white golf cart of the same size, on a plain light background. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 592,
-      "seed": 273444335
+      "seed": 7102
     },
     {
       "file": "04.png",

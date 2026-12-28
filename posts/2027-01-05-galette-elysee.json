@@ -30,8 +30,9 @@
       "title": "Une galette géante",
       "p1": "En 2026, les galettes de l'Élysée mesuraient 1,20 m de diamètre.",
       "p2": "Environ 7 kg chacune, faites par des artisans.",
-      "scene": "a giant round golden puff pastry cake on a long table with baker tools, rolling pin and whisk, no people",
-      "image": "04.png"
+      "scene": "a giant very flat thin round golden puff pastry galette with a scored crisscross pattern on top, seen from slightly above, on a long wooden table with a rolling pin and a whisk beside it",
+      "image": "04.png",
+      "seed": 7104
     },
     {
       "big": "Rome",
