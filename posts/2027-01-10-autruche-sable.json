@@ -30,8 +30,9 @@
       "title": "Face au danger",
       "p1": "Si elle ne peut pas fuir, elle s'allonge, cou à plat sur le sol.",
       "p2": "De loin, sa tête semble avoir disparu.",
-      "scene": "an ostrich lying flat on the sandy ground with its long neck stretched out along the ground, savanna",
-      "image": "04.png"
+      "scene": "an ostrich lying low on the sand with its long neck stretched out completely flat along the ground in front of it and its head resting on the ground, seen from the side, savanna",
+      "image": "04.png",
+      "seed": 7106
     },
     {
       "big": "70 km/h",
