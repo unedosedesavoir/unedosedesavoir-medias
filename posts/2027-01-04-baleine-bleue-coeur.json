@@ -67,7 +67,7 @@
     {
       "say": "Saviez-vous que le cœur de la baleine bleue peut ne battre que deux fois par minute ?",
       "sub": "Saviez-vous que le cœur de la baleine bleue peut ne battre que 2 fois par minute ?",
-      "image": "01-couverture.png"
+      "image": "02.png"
     },
     {
       "say": "Le plus grand animal du monde peut dépasser trente mètres de long.",
@@ -78,7 +78,7 @@
     {
       "say": "Le cœur d'une baleine bleue échouée pesait environ cent quatre-vingts kilos, la taille d'une voiturette de golf.",
       "sub": "Le cœur d'une baleine bleue échouée pesait environ 180 kg, la taille d'une voiturette de golf.",
-      "image": "03.png",
+      "image": "04.png",
       "big": "180 kg"
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
-      "image": "01-couverture.png"
+      "image": "02.png"
     }
   ]
 }
