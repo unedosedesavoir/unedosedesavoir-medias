@@ -67,7 +67,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~L'Australie est plus large que la Lune~~ (brouillon le 2026-12-19)
 - ~~Le secrétariat du Père Noël (Libourne, 1962 ; La Réunion grande épistolière)~~ (préparé pour le 2026-12-26)
 - ~~Kiritimati, premier lieu habité à fêter le Nouvel An~~ (préparé pour le 2027-01-02)
-- ~~Mafate, le cirque sans route (La Réunion)~~ (préparé pour le 2027-01-09, vidéo non produite)
+- ~~Mafate, le cirque sans route (La Réunion)~~ (préparé pour le 2027-01-09)
 
 ## Dimanche · Vrai ou faux
 - ~~« On n'utilise que 10 % de notre cerveau »~~ (brouillon le 2026-12-06)
@@ -78,7 +78,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~« Le sang est bleu dans les veines »~~ (brouillon le 2026-12-20)
 - ~~« Le sucre rend les enfants surexcités »~~ (préparé pour le 2026-12-27)
 - ~~« On perd la plupart de sa chaleur par la tête »~~ (préparé pour le 2027-01-03)
-- ~~« L'autruche se cache la tête dans le sable »~~ (préparé pour le 2027-01-10, vidéo non produite)
+- ~~« L'autruche se cache la tête dans le sable »~~ (préparé pour le 2027-01-10)
 
 ## Historique
 
@@ -143,10 +143,10 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2027-01-01 | vendredi | D'où vient le mot « étrennes » ? | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
 | 2027-01-02 | samedi | Kiritimati, premier à fêter le Nouvel An | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
 | 2027-01-03 | dimanche | « On perd la plupart de sa chaleur par la tête » (FAUX) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Chatterbox |
-| 2027-01-04 | lundi | Le cœur de la baleine bleue bat jusqu'à 2 fois par minute | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Piper siwis (ComfyUI arrêté) |
-| 2027-01-05 | mardi | À l'Élysée, la galette des rois n'a pas de fève (1975) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Piper siwis (ComfyUI arrêté) |
-| 2027-01-06 | mercredi | On cligne des yeux 15 000 fois par jour | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Piper siwis (ComfyUI arrêté) |
-| 2027-01-07 | jeudi | La foudre, 5 fois plus chaude que la surface du Soleil | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Piper siwis (ComfyUI arrêté) |
-| 2027-01-08 | vendredi | D'où vient le mot « janvier » ? (Janus) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés), voix Piper siwis (ComfyUI arrêté) |
-| 2027-01-09 | samedi | Mafate, le cirque sans route | JSON prêt, PAS de vidéo ni de Buffer (ComfyUI arrêté avant les illustrations) |
+| 2027-01-04 | lundi | Le cœur de la baleine bleue bat jusqu'à 2 fois par minute | Buffer, Reel + TikTok programmés (par la reprise des brouillons), voix Chatterbox |
+| 2027-01-05 | mardi | À l'Élysée, la galette des rois n'a pas de fève (1975) | Buffer, Reel + TikTok programmés (par la reprise des brouillons), voix Chatterbox |
+| 2027-01-06 | mercredi | On cligne des yeux 15 000 fois par jour | Buffer, Reel + TikTok programmés (par la reprise des brouillons), voix Chatterbox |
+| 2027-01-07 | jeudi | La foudre, 5 fois plus chaude que la surface du Soleil | Buffer, Reel + TikTok programmés (par la reprise des brouillons), voix Chatterbox |
+| 2027-01-08 | vendredi | D'où vient le mot « janvier » ? (Janus) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox |
+| 2027-01-09 | samedi | Mafate, le cirque sans route | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox (générés le 28/12 au soir) |
 | 2027-01-10 | dimanche | « L'autruche se cache la tête dans le sable » (FAUX) | JSON prêt, PAS de vidéo ni de Buffer (ComfyUI arrêté avant les illustrations) |
