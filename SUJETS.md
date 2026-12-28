@@ -149,4 +149,4 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2027-01-07 | jeudi | La foudre, 5 fois plus chaude que la surface du Soleil | Buffer, Reel + TikTok programmés (par la reprise des brouillons), voix Chatterbox |
 | 2027-01-08 | vendredi | D'où vient le mot « janvier » ? (Janus) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox |
 | 2027-01-09 | samedi | Mafate, le cirque sans route | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox (générés le 28/12 au soir) |
-| 2027-01-10 | dimanche | « L'autruche se cache la tête dans le sable » (FAUX) | JSON prêt, PAS de vidéo ni de Buffer (ComfyUI arrêté avant les illustrations) |
+| 2027-01-10 | dimanche | « L'autruche se cache la tête dans le sable » (FAUX) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox (générés le 28/12 au soir) |
