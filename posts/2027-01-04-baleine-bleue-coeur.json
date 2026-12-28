@@ -1,0 +1,99 @@
+{
+  "pillar": "lundi",
+  "slug": "2027-01-04-baleine-bleue-coeur",
+  "date": "2027-01-04",
+  "cover": {
+    "title": "Le cœur géant de la baleine bleue",
+    "subtitle": "Il peut battre 2 fois par minute",
+    "scene": "a huge blue whale swimming gracefully in the deep blue ocean, sun rays from the surface",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "30 m",
+      "title": "Le plus grand animal",
+      "p1": "Une baleine bleue adulte peut dépasser 30 mètres de long.",
+      "p2": "Plus que deux autobus mis bout à bout.",
+      "scene": "a long blue whale seen from the side next to two small simple yellow buses for scale, under water",
+      "image": "02.png"
+    },
+    {
+      "big": "180 kg",
+      "title": "Un cœur hors norme",
+      "p1": "Le cœur d'une baleine bleue échouée pesait environ 180 kg.",
+      "p2": "La taille d'une voiturette de golf.",
+      "scene": "a large stylized anatomical whale heart shape floating in blue water next to a tiny golf cart for scale",
+      "image": "03.png"
+    },
+    {
+      "big": "2",
+      "title": "2 battements par minute",
+      "p1": "En plongée, son cœur ralentit à 4 à 8 battements par minute.",
+      "p2": "Il est même descendu à 2.",
+      "scene": "a blue whale diving down into dark deep water with a simple slow pulse line drawn beside it",
+      "image": "04.png"
+    },
+    {
+      "big": "37",
+      "title": "Et en surface ?",
+      "p1": "Quand elle remonte respirer, il s'accélère jusqu'à 25 à 37 battements.",
+      "p2": "Mesuré en 2019 grâce à un capteur à ventouses.",
+      "scene": "a blue whale at the ocean surface blowing a tall spout of mist under a bright sky",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Quel animal vous fascine le plus ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le cœur d'une baleine bleue peut ne battre que 2 fois par minute 🐋\nUn cœur d'environ 180 kg, mesuré pour la première fois en 2019.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "animaux",
+    "baleine",
+    "ocean",
+    "nature",
+    "science"
+  ],
+  "tiktok_title": "Le cœur de la baleine bleue peut battre seulement 2 fois par minute",
+  "sources": [
+    "https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate",
+    "https://livescience.com/first-blue-whale-heartbeat.html"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que le cœur de la baleine bleue peut ne battre que deux fois par minute ?",
+      "sub": "Saviez-vous que le cœur de la baleine bleue peut ne battre que 2 fois par minute ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Le plus grand animal du monde peut dépasser trente mètres de long.",
+      "sub": "Le plus grand animal du monde peut dépasser 30 mètres de long.",
+      "image": "02.png",
+      "big": "30 m"
+    },
+    {
+      "say": "Le cœur d'une baleine bleue échouée pesait environ cent quatre-vingts kilos, la taille d'une voiturette de golf.",
+      "sub": "Le cœur d'une baleine bleue échouée pesait environ 180 kg, la taille d'une voiturette de golf.",
+      "image": "03.png",
+      "big": "180 kg"
+    },
+    {
+      "say": "En plongée, il ralentit à quatre à huit battements par minute, et il est même descendu à deux.",
+      "sub": "En plongée, il ralentit à 4 à 8 battements par minute, et il est même descendu à 2.",
+      "image": "04.png",
+      "big": "2"
+    },
+    {
+      "say": "En surface, il remonte jusqu'à trente-sept battements : une mesure réalisée en deux mille dix-neuf.",
+      "sub": "En surface, il remonte jusqu'à 37 battements : une mesure réalisée en 2019.",
+      "image": "05.png",
+      "big": "37"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

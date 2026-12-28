@@ -1,0 +1,94 @@
+{
+  "pillar": "samedi",
+  "slug": "2027-01-09-mafate",
+  "date": "2027-01-09",
+  "cover": {
+    "title": "Mafate, le cirque sans route",
+    "subtitle": "On y entre à pied ou en hélicoptère",
+    "scene": "a deep green volcanic cirque surrounded by steep cliffs with tiny colorful houses on a plateau, tropical island mountains",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "0 route",
+      "title": "Aucune route",
+      "p1": "À La Réunion, le cirque de Mafate n'a aucune route.",
+      "p2": "On y entre à pied ou en hélicoptère.",
+      "scene": "a narrow hiking trail winding along a steep green mountain ridge in a tropical cirque",
+      "image": "02.png"
+    },
+    {
+      "big": "900",
+      "title": "Des villages perchés",
+      "p1": "Moins de 900 habitants y vivent, répartis dans des îlets.",
+      "p2": "Des hameaux posés sur des plateaux.",
+      "scene": "a small hamlet of colorful wooden houses with tin roofs on a green plateau surrounded by high cliffs",
+      "image": "03.png"
+    },
+    {
+      "big": "Hélico",
+      "title": "Livré par les airs",
+      "p1": "Gaz, carburant et provisions arrivent surtout par hélicoptère.",
+      "p2": "Un ravitaillement coûteux.",
+      "scene": "a small helicopter carrying a cargo net below it flying over green tropical mountains",
+      "image": "04.png"
+    },
+    {
+      "big": "XIXe",
+      "title": "Un refuge d'esclaves marrons",
+      "p1": "Le cirque a été peuplé au XIXe siècle par des esclaves en fuite.",
+      "p2": "Son nom viendrait du malgache.",
+      "scene": "steep wild green mountains and deep valleys at sunrise with mist, no people",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous avez déjà marché jusqu'à Mafate ?",
+    "text": "Racontez-nous en commentaire !"
+  },
+  "caption": "À La Réunion, le cirque de Mafate n'a aucune route 🥾\nOn y entre à pied ou en hélicoptère, et moins de 900 personnes y vivent.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "lareunion",
+    "974",
+    "mafate",
+    "monde",
+    "randonnee"
+  ],
+  "tiktok_title": "Mafate, le cirque de La Réunion où aucune route ne mène",
+  "sources": [
+    "https://en.reunion.fr/discover/cirques/cirque-of-mafate/",
+    "https://www.manawa.com/fr/articles/comment-visiter-le-cirque-de-mafate",
+    "https://en.wikipedia.org/wiki/Mafate"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous qu'à La Réunion, aucune route ne mène au cirque de Mafate ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Pour y entrer, il faut marcher, ou prendre l'hélicoptère.",
+      "image": "02.png"
+    },
+    {
+      "say": "Moins de neuf cents habitants y vivent, répartis dans des îlets perchés sur des plateaux.",
+      "sub": "Moins de 900 habitants y vivent, répartis dans des îlets perchés sur des plateaux.",
+      "image": "03.png",
+      "big": "900"
+    },
+    {
+      "say": "Gaz, carburant et provisions arrivent surtout par hélicoptère.",
+      "image": "04.png"
+    },
+    {
+      "say": "Le cirque a été peuplé au dix-neuvième siècle par des esclaves marrons, et son nom viendrait du malgache.",
+      "sub": "Le cirque a été peuplé au XIXe siècle par des esclaves marrons, et son nom viendrait du malgache.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

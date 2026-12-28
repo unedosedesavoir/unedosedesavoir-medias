@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-08-mot-janvier",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of an ancient Roman stone archway doorway with a big old bronze key in front of it, at dawn. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 54176925
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an old Roman stone tablet without letters and a laurel wreath next to a stone archway. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 627998923
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a big wooden Roman door half open with warm light coming through, a key and a staff leaning beside it. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 939809373
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of an ancient bronze Roman coin showing a simple stylized double profile head looking left and right, flat graphic. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 828210174
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a small Roman temple with two large bronze doors wide open, columns, evening sky. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 180322664
+    }
+  ]
+}

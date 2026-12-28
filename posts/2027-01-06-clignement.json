@@ -1,0 +1,98 @@
+{
+  "pillar": "mercredi",
+  "slug": "2027-01-06-clignement",
+  "date": "2027-01-06",
+  "cover": {
+    "title": "Vous clignez des yeux 15 000 fois par jour",
+    "subtitle": "Sans même y penser",
+    "scene": "a large stylized almond-shaped eye icon with long lashes half closing, simple geometric shapes, no face",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "15",
+      "title": "Toutes les 4 secondes",
+      "p1": "Un adulte cligne des yeux environ 14 à 17 fois par minute.",
+      "p2": "Un réflexe presque toujours inconscient.",
+      "scene": "a simple stylized eye icon next to a round wall clock, flat geometric shapes",
+      "image": "02.png"
+    },
+    {
+      "big": "15 000",
+      "title": "Des milliers par jour",
+      "p1": "Sur une journée éveillée, cela fait environ 15 000 clignements.",
+      "p2": "Certains en font plus, d'autres moins.",
+      "scene": "a sun rising and setting over a row of many small stylized eye icons, simple pattern",
+      "image": "03.png"
+    },
+    {
+      "big": "0,1 s",
+      "title": "Un éclair",
+      "p1": "Un clignement dure de 0,1 à 0,4 seconde.",
+      "p2": "Trop court pour que vous remarquiez le noir.",
+      "scene": "a stopwatch with a tiny stylized closed eye icon beside it, motion lines",
+      "image": "04.png"
+    },
+    {
+      "big": "Larmes",
+      "title": "À quoi ça sert ?",
+      "p1": "Chaque clignement étale les larmes et nettoie l'œil.",
+      "p2": "Il le protège aussi des poussières et de la lumière vive.",
+      "scene": "a stylized eye icon with tiny blue water droplets spreading over it and small dust specks blown away",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y aviez déjà pensé ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Vous clignez des yeux environ 15 000 fois par jour 👁️\nChaque clignement étale les larmes et nettoie l'œil.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "corpshumain",
+    "yeux",
+    "sante",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Combien de fois clignez-vous des yeux par jour ?",
+  "sources": [
+    "https://my.clevelandclinic.org/health/body/blinking",
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100706",
+    "https://aoa.org/news/clinical-eye-care/the-benefits-of-blinking"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que vous clignez des yeux environ quinze mille fois par jour ?",
+      "sub": "Saviez-vous que vous clignez des yeux environ 15 000 fois par jour ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Un adulte cligne des yeux environ quatorze à dix-sept fois par minute, sans y penser.",
+      "sub": "Un adulte cligne des yeux environ 14 à 17 fois par minute, sans y penser.",
+      "image": "02.png",
+      "big": "15"
+    },
+    {
+      "say": "Sur une journée éveillée, cela fait environ quinze mille clignements.",
+      "sub": "Sur une journée éveillée, cela fait environ 15 000 clignements.",
+      "image": "03.png",
+      "big": "15 000"
+    },
+    {
+      "say": "Chaque clignement dure de un à quatre dixièmes de seconde : trop court pour remarquer le noir.",
+      "sub": "Chaque clignement dure de 0,1 à 0,4 seconde : trop court pour remarquer le noir.",
+      "image": "04.png",
+      "big": "0,1 s"
+    },
+    {
+      "say": "Il étale les larmes, nettoie l'œil et le protège des poussières.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

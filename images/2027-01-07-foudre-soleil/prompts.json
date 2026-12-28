@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-07-foudre-soleil",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a bright jagged lightning bolt striking down from dark storm clouds over a flat plain at night. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 494190862
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a glowing lightning bolt next to a big glowing sun, side by side comparison, dark sky. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 667310031
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a single lightning bolt with glowing orange heat waves in the air around it, night sky. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 925662553
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a lightning bolt with concentric circular sound waves spreading out over a dark landscape. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 6470394
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of planet Earth seen from space with many tiny lightning flashes scattered over clouds. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 10452588
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-06-clignement",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a large stylized almond-shaped eye icon with long lashes half closing, simple geometric shapes, no face. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 494117516
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a simple stylized eye icon next to a round wall clock, flat geometric shapes. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 235361481
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a sun rising and setting over a row of many small stylized eye icons, simple pattern. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 83895391
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a stopwatch with a tiny stylized closed eye icon beside it, motion lines. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 699668476
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a stylized eye icon with tiny blue water droplets spreading over it and small dust specks blown away. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 588799338
+    }
+  ]
+}

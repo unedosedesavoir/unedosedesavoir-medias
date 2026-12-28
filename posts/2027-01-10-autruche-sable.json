@@ -1,0 +1,93 @@
+{
+  "pillar": "dimanche",
+  "slug": "2027-01-10-autruche-sable",
+  "date": "2027-01-10",
+  "cover": {
+    "title": "« L'autruche se cache la tête dans le sable »",
+    "subtitle": "Vrai ou faux ?",
+    "scene": "an ostrich standing tall on a sandy savanna with acacia trees, head up, alert",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "FAUX",
+      "title": "Une légende antique",
+      "p1": "Aucune autruche ne s'enfouit la tête pour se cacher.",
+      "p2": "L'idée remonterait à Pline l'Ancien.",
+      "scene": "an ostrich standing proudly with its head high on golden sand dunes",
+      "image": "02.png"
+    },
+    {
+      "big": "Nid",
+      "title": "Elle s'occupe de ses œufs",
+      "p1": "Elle pond dans un trou creusé dans le sable.",
+      "p2": "Plusieurs fois par jour, elle tourne les œufs avec son bec.",
+      "scene": "an ostrich bending down over a shallow sandy nest hole holding several large cream eggs",
+      "image": "03.png"
+    },
+    {
+      "big": "À plat",
+      "title": "Face au danger",
+      "p1": "Si elle ne peut pas fuir, elle s'allonge, cou à plat sur le sol.",
+      "p2": "De loin, sa tête semble avoir disparu.",
+      "scene": "an ostrich lying flat on the sandy ground with its long neck stretched out along the ground, savanna",
+      "image": "04.png"
+    },
+    {
+      "big": "70 km/h",
+      "title": "Sa vraie défense",
+      "p1": "Plus grand oiseau du monde, elle court jusqu'à 70 km/h.",
+      "p2": "Et ses coups de patte sont redoutables.",
+      "scene": "an ostrich running fast across a savanna with dust behind it, motion lines",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Non, l'autruche ne se cache pas la tête dans le sable 🪶\nElle tourne ses œufs… ou s'aplatit au sol face au danger.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "vraioufaux",
+    "ideerecue",
+    "autruche",
+    "animaux",
+    "apprendre"
+  ],
+  "tiktok_title": "Vrai ou faux : l'autruche se cache la tête dans le sable ?",
+  "sources": [
+    "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand",
+    "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand"
+  ],
+  "voix": [
+    {
+      "say": "Vrai ou faux : l'autruche se cache la tête dans le sable ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Faux ! Cette légende remonterait à Pline l'Ancien, un auteur romain.",
+      "image": "02.png",
+      "big": "FAUX"
+    },
+    {
+      "say": "En fait, l'autruche pond dans un trou de sable, et tourne ses œufs avec son bec plusieurs fois par jour.",
+      "image": "03.png"
+    },
+    {
+      "say": "Face au danger, elle peut aussi s'allonger, cou à plat sur le sol : de loin, sa tête semble disparaître.",
+      "image": "04.png"
+    },
+    {
+      "say": "Sa vraie défense ? Courir jusqu'à soixante-dix kilomètres à l'heure !",
+      "sub": "Sa vraie défense ? Courir jusqu'à 70 km/h !",
+      "image": "05.png",
+      "big": "70 km/h"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

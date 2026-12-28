@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-04-baleine-bleue-coeur",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a huge blue whale swimming gracefully in the deep blue ocean, sun rays from the surface. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 97442412
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a long blue whale seen from the side next to two small simple yellow buses for scale, under water. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 21314937
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a large stylized anatomical whale heart shape floating in blue water next to a tiny golf cart for scale. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 273444335
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a blue whale diving down into dark deep water with a simple slow pulse line drawn beside it. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 582173772
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a blue whale at the ocean surface blowing a tall spout of mist under a bright sky. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 726597338
+    }
+  ]
+}

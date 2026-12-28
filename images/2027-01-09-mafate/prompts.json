@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-09-mafate",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a deep green volcanic cirque surrounded by steep cliffs with tiny colorful houses on a plateau, tropical island mountains. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 587234502
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a narrow hiking trail winding along a steep green mountain ridge in a tropical cirque. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 919313009
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a small hamlet of colorful wooden houses with tin roofs on a green plateau surrounded by high cliffs. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 103932135
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a small helicopter carrying a cargo net below it flying over green tropical mountains. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 752345412
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of steep wild green mountains and deep valleys at sunrise with mist, no people. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 830045138
+    }
+  ]
+}

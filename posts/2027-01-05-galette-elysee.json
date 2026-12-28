@@ -1,0 +1,96 @@
+{
+  "pillar": "mardi",
+  "slug": "2027-01-05-galette-elysee",
+  "date": "2027-01-05",
+  "cover": {
+    "title": "À l'Élysée, la galette n'a pas de fève",
+    "subtitle": "Une tradition depuis 1975",
+    "scene": "a large golden puff pastry king cake with a scored leaf pattern on an elegant table in a grand classical French palace room",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1975",
+      "title": "Pas de roi à l'Élysée",
+      "p1": "Depuis 1975, la galette servie au président ne cache aucune fève.",
+      "p2": "Une tradition lancée sous Giscard d'Estaing.",
+      "scene": "a golden king cake on a silver tray in front of tall ornate palace windows, no people",
+      "image": "02.png"
+    },
+    {
+      "big": "Roi",
+      "title": "Pourquoi pas de fève ?",
+      "p1": "Celui qui trouve la fève devient roi d'un jour.",
+      "p2": "Impensable pour le président de la République !",
+      "scene": "a simple golden paper crown lying next to a slice of king cake on a plate",
+      "image": "03.png"
+    },
+    {
+      "big": "1,20 m",
+      "title": "Une galette géante",
+      "p1": "En 2026, les galettes de l'Élysée mesuraient 1,20 m de diamètre.",
+      "p2": "Environ 7 kg chacune, faites par des artisans.",
+      "scene": "a giant round golden puff pastry cake on a long table with baker tools, rolling pin and whisk, no people",
+      "image": "04.png"
+    },
+    {
+      "big": "Rome",
+      "title": "Une tradition très ancienne",
+      "p1": "Elle remonterait aux Saturnales romaines.",
+      "p2": "On y tirait déjà au sort un roi d'un jour.",
+      "scene": "ancient Roman columns and a festive table with bread, grapes and oil lamps at night",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Frangipane ou brioche ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "À l'Élysée, la galette des rois n'a pas de fève 👑\nUne tradition républicaine depuis 1975 : pas de roi chez le président.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "histoire",
+    "galettedesrois",
+    "epiphanie",
+    "anecdote",
+    "apprendre"
+  ],
+  "tiktok_title": "Pourquoi la galette des rois de l'Élysée n'a pas de fève",
+  "sources": [
+    "https://www.futura-sciences.com/sciences/actualites/evenements-elysee-galette-cache-detail-na-rien-anodin-129868/",
+    "https://www.connexionfrance.com/article/Mag/Food-and-Drink/France-s-galette-des-rois-Six-facts-about-this-January-6-cake",
+    "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/335783-did-you-know-that-the-galette-des-rois-served-at-the-elysee-palace-never-includes-a-feve",
+    "https://www.elysee.fr/en/maison-elysee/2026/12/13/no-kings-cake-for-epiphany-2027-but-an-exceptional-republican-chefs-cake-made-in-the-kitchens-of-the-elysee-palace"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous qu'à l'Élysée, la galette des rois n'a pas de fève ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Depuis mille neuf cent soixante-quinze et Valéry Giscard d'Estaing, la galette du président ne cache aucune fève.",
+      "sub": "Depuis 1975 et Valéry Giscard d'Estaing, la galette du président ne cache aucune fève.",
+      "image": "02.png",
+      "big": "1975"
+    },
+    {
+      "say": "La raison : celui qui trouve la fève devient roi d'un jour. Impensable pour un président de la République !",
+      "image": "03.png"
+    },
+    {
+      "say": "En deux mille vingt-six, ces galettes mesuraient un mètre vingt de diamètre.",
+      "sub": "En 2026, ces galettes mesuraient 1,20 m de diamètre.",
+      "image": "04.png",
+      "big": "1,20 m"
+    },
+    {
+      "say": "Et la tradition remonterait aux Saturnales romaines, où l'on tirait déjà au sort un roi d'un jour.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

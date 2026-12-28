@@ -1,0 +1,96 @@
+{
+  "pillar": "jeudi",
+  "slug": "2027-01-07-foudre-soleil",
+  "date": "2027-01-07",
+  "cover": {
+    "title": "La foudre, 5 fois plus chaude que le Soleil",
+    "subtitle": "Enfin, que sa surface",
+    "scene": "a bright jagged lightning bolt striking down from dark storm clouds over a flat plain at night",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "30 000 °C",
+      "title": "Une chaleur extrême",
+      "p1": "Un éclair chauffe l'air jusqu'à près de 30 000 °C.",
+      "p2": "Environ 5 fois la surface du Soleil.",
+      "scene": "a glowing lightning bolt next to a big glowing sun, side by side comparison, dark sky",
+      "image": "02.png"
+    },
+    {
+      "big": "Air",
+      "title": "C'est l'air qui chauffe",
+      "p1": "La foudre est un courant électrique : l'air lui résiste.",
+      "p2": "Mauvais conducteur, il chauffe énormément.",
+      "scene": "a single lightning bolt with glowing orange heat waves in the air around it, night sky",
+      "image": "03.png"
+    },
+    {
+      "big": "Boum",
+      "title": "D'où vient le tonnerre ?",
+      "p1": "L'air chauffé se dilate brutalement et vibre.",
+      "p2": "Cette onde, c'est le tonnerre.",
+      "scene": "a lightning bolt with concentric circular sound waves spreading out over a dark landscape",
+      "image": "04.png"
+    },
+    {
+      "big": "100",
+      "title": "Partout sur Terre",
+      "p1": "Environ 100 éclairs frappent le sol chaque seconde dans le monde.",
+      "p2": "Selon National Geographic.",
+      "scene": "planet Earth seen from space with many tiny lightning flashes scattered over clouds",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Les orages vous font peur ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Un éclair chauffe l'air jusqu'à près de 30 000 °C ⚡\nEnviron 5 fois la surface du Soleil.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "science",
+    "foudre",
+    "meteo",
+    "orage",
+    "apprendre"
+  ],
+  "tiktok_title": "La foudre est 5 fois plus chaude que la surface du Soleil",
+  "sources": [
+    "https://weather.gov/safety/lightning-temperature",
+    "https://www.nationalgeographic.com/environment/natural-disasters/lightning/",
+    "https://www.sciencefocus.com/planet-earth/why-lightning-is-so-powerful"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que la foudre est environ cinq fois plus chaude que la surface du Soleil ?",
+      "sub": "Saviez-vous que la foudre est environ 5 fois plus chaude que la surface du Soleil ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Un éclair chauffe l'air jusqu'à près de trente mille degrés.",
+      "sub": "Un éclair chauffe l'air jusqu'à près de 30 000 °C.",
+      "image": "02.png",
+      "big": "30 000 °C"
+    },
+    {
+      "say": "Car la foudre est un courant électrique, et l'air, mauvais conducteur, chauffe énormément en lui résistant.",
+      "image": "03.png"
+    },
+    {
+      "say": "Cet air surchauffé se dilate brutalement et vibre : c'est le tonnerre.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et dans le monde, environ cent éclairs frappent le sol chaque seconde.",
+      "sub": "Et dans le monde, environ 100 éclairs frappent le sol chaque seconde.",
+      "image": "05.png",
+      "big": "100"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

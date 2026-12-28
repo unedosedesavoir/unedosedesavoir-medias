@@ -1,0 +1,95 @@
+{
+  "pillar": "vendredi",
+  "slug": "2027-01-08-mot-janvier",
+  "date": "2027-01-08",
+  "cover": {
+    "title": "D'où vient le mot « janvier » ?",
+    "subtitle": "D'un dieu romain à deux visages",
+    "scene": "an ancient Roman stone archway doorway with a big old bronze key in front of it, at dawn",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Janus",
+      "title": "Le mois de Janus",
+      "p1": "« Janvier » vient du latin Ianuarius, le mois de Janus.",
+      "p2": "Un dieu romain très ancien.",
+      "scene": "an old Roman stone tablet without letters and a laurel wreath next to a stone archway",
+      "image": "02.png"
+    },
+    {
+      "big": "Porte",
+      "title": "Le dieu des portes",
+      "p1": "Janus veillait sur les seuils et les passages.",
+      "p2": "En latin, la porte se disait janua.",
+      "scene": "a big wooden Roman door half open with warm light coming through, a key and a staff leaning beside it",
+      "image": "03.png"
+    },
+    {
+      "big": "2",
+      "title": "Deux visages",
+      "p1": "Il était représenté avec deux visages opposés.",
+      "p2": "L'un vers le passé, l'autre vers l'avenir.",
+      "scene": "an ancient bronze Roman coin showing a simple stylized double profile head looking left and right, flat graphic",
+      "image": "04.png"
+    },
+    {
+      "big": "Guerre",
+      "title": "Un temple ouvert",
+      "p1": "Les portes de son temple restaient ouvertes en temps de guerre.",
+      "p2": "Rome étant souvent en guerre, elles fermaient rarement.",
+      "scene": "a small Roman temple with two large bronze doors wide open, columns, evening sky",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Quel mois aimeriez-vous décortiquer ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "« Janvier » vient de Janus, le dieu romain des portes 🚪\nUn dieu à deux visages : l'un vers le passé, l'autre vers l'avenir.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "etymologie",
+    "languefrancaise",
+    "motsfrancais",
+    "mythologie",
+    "apprendre"
+  ],
+  "tiktok_title": "D'où vient le mot « janvier » ? Le dieu romain à deux visages",
+  "sources": [
+    "https://www.universalis.fr/encyclopedie/janus/",
+    "https://www.etymonline.com/fr/word/January",
+    "https://www.worldhistory.org/trans/fr/1-12087/janus/"
+  ],
+  "voix": [
+    {
+      "say": "D'où vient le mot janvier ? D'un dieu romain à deux visages.",
+      "sub": "D'où vient le mot « janvier » ? D'un dieu romain à deux visages.",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Janvier vient du latin Ianuarius : le mois de Janus.",
+      "sub": "« Janvier » vient du latin Ianuarius : le mois de Janus.",
+      "image": "02.png",
+      "big": "Janus"
+    },
+    {
+      "say": "Janus était le dieu des portes et des passages. En latin, la porte se disait janua.",
+      "image": "03.png"
+    },
+    {
+      "say": "On le représentait avec deux visages : l'un tourné vers le passé, l'autre vers l'avenir.",
+      "image": "04.png",
+      "big": "2"
+    },
+    {
+      "say": "Les portes de son temple restaient ouvertes en temps de guerre, et elles fermaient rarement !",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

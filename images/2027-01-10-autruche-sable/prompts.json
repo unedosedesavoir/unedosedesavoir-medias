@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-10-autruche-sable",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of an ostrich standing tall on a sandy savanna with acacia trees, head up, alert. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 429455746
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of an ostrich standing proudly with its head high on golden sand dunes. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 775388155
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of an ostrich bending down over a shallow sandy nest hole holding several large cream eggs. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 496337261
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of an ostrich lying flat on the sandy ground with its long neck stretched out along the ground, savanna. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 344228046
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of an ostrich running fast across a savanna with dust behind it, motion lines. Bold simple geometric shapes, limited palette of charcoal black, coral red, warm grey and white, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 958290520
+    }
+  ]
+}

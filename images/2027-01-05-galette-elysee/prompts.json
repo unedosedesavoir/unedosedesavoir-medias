@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-05-galette-elysee",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a large golden puff pastry king cake with a scored leaf pattern on an elegant table in a grand classical French palace room. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 91170865
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a golden king cake on a silver tray in front of tall ornate palace windows, no people. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 673815465
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a simple golden paper crown lying next to a slice of king cake on a plate. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 919156031
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a giant round golden puff pastry cake on a long table with baker tools, rolling pin and whisk, no people. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 865754268
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of ancient Roman columns and a festive table with bread, grapes and oil lamps at night. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 151167498
+    }
+  ]
+}
