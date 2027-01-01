@@ -5,9 +5,8 @@
   "cover": {
     "title": "Le plus grand désert du monde est glacé",
     "subtitle": "Et ce n'est pas le Sahara",
-    "scene": "an endless flat white polar ice sheet under a pale blue sky with a low pale sun on the horizon, only ice and snow, no trees, no plants, no animals",
-    "image": "01-couverture.png",
-    "seed": 5521
+    "scene": "planet Earth seen from directly below the South Pole, showing the large white continent of Antarctica in the center surrounded by blue ocean (même image que la slide 03)",
+    "image": "01-couverture.png"
   },
   "slides": [
     {
