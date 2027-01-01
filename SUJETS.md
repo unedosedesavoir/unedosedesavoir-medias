@@ -13,6 +13,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Les yeux des rennes passent du doré au bleu en hiver~~ (préparé pour le 2026-12-21)
 - ~~Le paresseux ne descend qu'une fois par semaine (besoins, papillons, algues)~~ (préparé pour le 2026-12-28)
 - ~~Le cœur de la baleine bleue (180 kg, 2 battements par minute)~~ (préparé pour le 2027-01-04)
+- ~~Le colibri, seul oiseau qui vole en marche arrière (cœur > 1 200 bpm)~~ (préparé pour le 2027-01-11)
 
 ## Mardi · Histoire insolite
 - ~~La tour Eiffel devait être démontée, sauvée par la radio~~ (programmé le 2026-12-01)
@@ -24,6 +25,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le sapin de Noël : la plus ancienne mention écrite (Sélestat, 1521)~~ (préparé pour le 2026-12-22)
 - ~~Le 1er janvier fixé par l'édit de Roussillon (1564, appliqué en 1567)~~ (préparé pour le 2026-12-29)
 - ~~La galette de l'Élysée sans fève (depuis 1975)~~ (préparé pour le 2027-01-05)
+- ~~La tour de Pise penchait dès le chantier (1173, fermée 1990-2001)~~ (préparé pour le 2027-01-12)
 
 ## Mercredi · Corps humain
 - ~~Un bébé a près de 300 os, l'adulte 206~~ (brouillon le 2026-12-02)
@@ -35,6 +37,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Les ongles des mains poussent deux fois plus vite que ceux des pieds~~ (préparé pour le 2026-12-23)
 - ~~On perd 50 à 100 cheveux par jour (sur environ 100 000)~~ (préparé pour le 2026-12-30)
 - ~~On cligne des yeux environ 15 000 fois par jour~~ (préparé pour le 2027-01-06)
+- ~~2 millions de globules rouges fabriqués par seconde~~ (préparé pour le 2027-01-13)
 
 ## Jeudi · Sciences et espace
 - ~~La Lune s'éloigne de 3,8 cm par an~~ (brouillon le 2026-12-03)
@@ -46,6 +49,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Pourquoi les flocons de neige ont six branches~~ (préparé pour le 2026-12-24)
 - ~~La Terre au plus près du Soleil début janvier (périhélie)~~ (préparé pour le 2026-12-31)
 - ~~La foudre, environ 5 fois plus chaude que la surface du Soleil~~ (préparé pour le 2027-01-07)
+- ~~Olympus Mons, plus grand volcan du système solaire~~ (préparé pour le 2027-01-14)
 
 ## Vendredi · Origine des mots et expressions
 - ~~« Salaire » vient du sel (et la légende des soldats payés en sel)~~ (brouillon le 2026-12-04)
@@ -57,6 +61,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~D'où vient le mot « Noël » ? (natalis dies)~~ (préparé pour le 2026-12-25)
 - ~~D'où vient le mot « étrennes » ? (strena, Strenia)~~ (préparé pour le 2027-01-01)
 - ~~D'où vient le mot « janvier » ? (Janus)~~ (préparé pour le 2027-01-08)
+- ~~D'où vient le mot « OK » ? (Boston, 1839)~~ (préparé pour le 2027-01-15)
 
 ## Samedi · Le monde
 - ~~La Réunion, record mondial de pluie en 24 heures (cyclone Denise, 1966)~~ (programmé le 2026-11-07)
@@ -68,6 +73,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~Le secrétariat du Père Noël (Libourne, 1962 ; La Réunion grande épistolière)~~ (préparé pour le 2026-12-26)
 - ~~Kiritimati, premier lieu habité à fêter le Nouvel An~~ (préparé pour le 2027-01-02)
 - ~~Mafate, le cirque sans route (La Réunion)~~ (préparé pour le 2027-01-09)
+- ~~Le plus grand désert du monde est l'Antarctique~~ (préparé pour le 2027-01-16)
 
 ## Dimanche · Vrai ou faux
 - ~~« On n'utilise que 10 % de notre cerveau »~~ (brouillon le 2026-12-06)
@@ -79,6 +85,7 @@ Chaque fait reste à vérifier sur au moins deux sources avant publication.
 - ~~« Le sucre rend les enfants surexcités »~~ (préparé pour le 2026-12-27)
 - ~~« On perd la plupart de sa chaleur par la tête »~~ (préparé pour le 2027-01-03)
 - ~~« L'autruche se cache la tête dans le sable »~~ (préparé pour le 2027-01-10)
+- ~~« Le rouge rend les taureaux furieux »~~ (préparé pour le 2027-01-17)
 
 ## Historique
 
@@ -150,3 +157,10 @@ gardent leur nom d'origine ; la date de publication est le champ `date`).
 | 2027-01-08 | vendredi | D'où vient le mot « janvier » ? (Janus) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox |
 | 2027-01-09 | samedi | Mafate, le cirque sans route | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox (générés le 28/12 au soir) |
 | 2027-01-10 | dimanche | « L'autruche se cache la tête dans le sable » (FAUX) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota », voix Chatterbox (générés le 28/12 au soir) |
+| 2027-01-11 | lundi | Le colibri, seul oiseau qui vole en marche arrière | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-12 | mardi | La tour de Pise penchait avant d'être terminée | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-13 | mercredi | 2 millions de globules rouges par seconde | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-14 | jeudi | Olympus Mons, le plus grand volcan du système solaire | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-15 | vendredi | D'où vient le mot « OK » ? (1839) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-16 | samedi | Le plus grand désert du monde est l'Antarctique | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
+| 2027-01-17 | dimanche | « Le rouge rend les taureaux furieux » (FAUX) | Buffer, Reel + TikTok en BROUILLONS datés « en-attente-quota » (limite de 10 programmés par chaîne), voix Chatterbox |
