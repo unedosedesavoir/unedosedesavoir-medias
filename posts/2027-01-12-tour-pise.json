@@ -1,0 +1,95 @@
+{
+  "pillar": "mardi",
+  "slug": "2027-01-12-tour-pise",
+  "date": "2027-01-12",
+  "cover": {
+    "title": "La tour de Pise penchait dès le chantier",
+    "subtitle": "Et on l'a redressée… un peu",
+    "scene": "a white marble cylindrical bell tower with rows of arched colonnades leaning noticeably to one side, blue sky, green lawn",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1173",
+      "title": "Un sol trop mou",
+      "p1": "Le chantier débute en 1173 sur un sol d'argile et de sable.",
+      "p2": "Quelques années plus tard, la tour penche déjà.",
+      "scene": "cross-section of soft layered clay and sand ground under an unfinished short stone tower that tilts to one side",
+      "image": "02.png"
+    },
+    {
+      "big": "2 siècles",
+      "title": "Un chantier interminable",
+      "p1": "Guerres et interruptions : il faut près de deux siècles pour l'achever.",
+      "p2": "Ces pauses ont laissé le sol se tasser.",
+      "scene": "an unfinished medieval white stone tower surrounded by wooden scaffolding and a wooden crane, no people",
+      "image": "03.png"
+    },
+    {
+      "big": "5,5°",
+      "title": "Fermée en 1990",
+      "p1": "En 1990, elle penche de 5,5 degrés : on la ferme au public.",
+      "p2": "Elle ne rouvre qu'en 2001.",
+      "scene": "a leaning white marble tower held by steel cables, with stacked grey lead blocks at its base and construction barriers",
+      "image": "04.png"
+    },
+    {
+      "big": "50 cm",
+      "title": "Redressée de justesse",
+      "p1": "On retire de la terre sous le côté qui remonte, avec du plomb en contrepoids.",
+      "p2": "Elle gagne près d'un demi-mètre.",
+      "scene": "a leaning white marble tower with a small excavator digging soil at the base on one side, engineering work",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous avez déjà fait la photo qui « retient » la tour ?",
+    "text": "Dites-le-nous en commentaire !"
+  },
+  "caption": "La tour de Pise a commencé à pencher avant même d'être terminée 🏛️\nFermée en 1990, elle a été redressée de près d'un demi-mètre.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "histoire",
+    "pise",
+    "italie",
+    "anecdote",
+    "apprendre"
+  ],
+  "tiktok_title": "La tour de Pise penchait avant même d'être terminée",
+  "sources": [
+    "https://www.history.com/articles/why-does-the-leaning-tower-of-pisa-lean",
+    "https://www.smithsonianmag.com/smart-news/leaning-tower-pisa-has-gotten-little-straighter-180970882/"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que la tour de Pise penchait avant même d'être terminée ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Son chantier commence en onze cent soixante-treize, sur un sol mou d'argile et de sable : quelques années plus tard, elle penche déjà.",
+      "sub": "Son chantier commence en 1173, sur un sol mou d'argile et de sable : quelques années plus tard, elle penche déjà.",
+      "image": "02.png",
+      "big": "1173"
+    },
+    {
+      "say": "Guerres et interruptions : il faudra près de deux siècles pour l'achever.",
+      "image": "03.png"
+    },
+    {
+      "say": "En mille neuf cent quatre-vingt-dix, elle penche de cinq degrés et demi : on la ferme au public.",
+      "sub": "En 1990, elle penche de 5,5 degrés : on la ferme au public.",
+      "image": "04.png",
+      "big": "5,5°"
+    },
+    {
+      "say": "Après onze ans de travaux, elle a été redressée de près d'un demi-mètre.",
+      "sub": "Après 11 ans de travaux, elle a été redressée de près d'un demi-mètre.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

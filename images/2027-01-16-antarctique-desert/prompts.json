@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-16-antarctique-desert",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a vast flat white ice sheet of Antarctica under a pale blue sky, a few distant ice ridges. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 940519156
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a single small grey cloud dropping only three raindrops over a dry empty landscape. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 891499798
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a globe seen from below showing a large white Antarctic continent surrounded by blue ocean. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 680500096
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a lonely small research station with a few huts on a flat icy plateau with light sparse snowfall. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 161522211
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a thermometer with a very low blue level planted in deep snow on a windy icy plateau. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 842816693
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "pillar": "jeudi",
+  "slug": "2027-01-14-olympus-mons",
+  "date": "2027-01-14",
+  "cover": {
+    "title": "Le plus grand volcan du système solaire",
+    "subtitle": "Il n'est pas sur Terre, mais sur Mars",
+    "scene": "a gigantic broad flat shield volcano with a wide summit crater on a rusty red Mars landscape, dark sky with small stars",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "20 km",
+      "title": "Plus de 2 fois l'Everest",
+      "p1": "Olympus Mons dépasse 20 km de haut.",
+      "p2": "L'Everest culmine à 8,8 km.",
+      "scene": "a gigantic volcano on red Mars next to a tiny snowy Earth mountain for scale, side view",
+      "image": "02.png"
+    },
+    {
+      "big": "600 km",
+      "title": "Large comme une région",
+      "p1": "Sa base mesure environ 600 km de diamètre.",
+      "p2": "Presque la distance Paris–Marseille.",
+      "scene": "top view of a huge round shield volcano with a crater in the middle on the red surface of Mars, surrounded by cliffs",
+      "image": "03.png"
+    },
+    {
+      "big": "Gravité",
+      "title": "Une planète plus légère",
+      "p1": "La gravité de Mars est plus faible que sur Terre.",
+      "p2": "La lave peut s'empiler plus haut.",
+      "scene": "glowing orange lava flows piling up on the gentle slopes of a huge volcano on a red planet",
+      "image": "04.png"
+    },
+    {
+      "big": "Point chaud",
+      "title": "Un magma fidèle",
+      "p1": "Sans plaques tectoniques qui bougent, le magma remonte au même endroit.",
+      "p2": "Pendant des centaines de millions d'années.",
+      "scene": "cross-section of a red planet crust with a glowing magma plume rising straight up beneath one single giant volcano",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous aimeriez voir Mars de vos yeux ?",
+    "text": "Dites-le en commentaire !"
+  },
+  "caption": "Le plus grand volcan du système solaire est sur Mars 🌋\nOlympus Mons dépasse 20 km de haut, plus de 2 fois l'Everest.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "espace",
+    "mars",
+    "volcan",
+    "astronomie",
+    "science"
+  ],
+  "tiktok_title": "Le plus grand volcan du système solaire est sur Mars",
+  "sources": [
+    "https://science.nasa.gov/mars/facts/olympus-mons/",
+    "https://www.space.com/20133-olympus-mons-giant-mountain-of-mars.html"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que le plus grand volcan du système solaire se trouve sur Mars ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Olympus Monss dépasse vingt kilomètres de haut : plus de deux fois l'Everest.",
+      "sub": "Olympus Mons dépasse 20 km de haut : plus de 2 fois l'Everest.",
+      "image": "02.png",
+      "big": "20 km"
+    },
+    {
+      "say": "Sa base mesure environ six cents kilomètres : presque la distance entre Paris et Marseille.",
+      "sub": "Sa base mesure environ 600 km : presque la distance entre Paris et Marseille.",
+      "image": "03.png",
+      "big": "600 km"
+    },
+    {
+      "say": "Sur Mars, la gravité est plus faible : la lave peut s'empiler beaucoup plus haut.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et sans plaques tectoniques qui bougent, le magma remonte toujours au même endroit.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

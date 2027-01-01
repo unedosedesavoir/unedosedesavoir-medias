@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-12-tour-pise",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a white marble cylindrical bell tower with rows of arched colonnades leaning noticeably to one side, blue sky, green lawn. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 673863651
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of cross-section of soft layered clay and sand ground under an unfinished short stone tower that tilts to one side. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 319268611
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of an unfinished medieval white stone tower surrounded by wooden scaffolding and a wooden crane, no people. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 248439701
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a leaning white marble tower held by steel cables, with stacked grey lead blocks at its base and construction barriers. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 667145270
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a leaning white marble tower with a small excavator digging soil at the base on one side, engineering work. Bold simple geometric shapes, limited palette of warm parchment beige, terracotta orange, dark brown and muted teal, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 341421728
+    }
+  ]
+}

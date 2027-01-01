@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-15-mot-ok",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a vintage 19th century wooden writing desk with a feather quill, an inkwell and blank paper sheets, window with harbor and sailing ships. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 114374892
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a vintage 19th century hand printing press in a wooden workshop with blank paper sheets. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 452616891
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a feather quill pen writing on blank paper with playful ink splashes and swirls. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 134058541
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a 19th century political rally with striped flags and blank banners, small generic silhouettes of a crowd, no faces. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 615081358
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of an old library with stacks of books and a magnifying glass lying on an open blank book. Bold simple geometric shapes, limited palette of deep purple, lilac, soft lavender and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 403933976
+    }
+  ]
+}

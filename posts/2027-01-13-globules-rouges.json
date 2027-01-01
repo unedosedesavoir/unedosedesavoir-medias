@@ -1,0 +1,93 @@
+{
+  "pillar": "mercredi",
+  "slug": "2027-01-13-globules-rouges",
+  "date": "2027-01-13",
+  "cover": {
+    "title": "2 millions de globules rouges par seconde",
+    "subtitle": "Votre moelle osseuse ne s'arrête jamais",
+    "scene": "many round red blood cells flowing through a wide blood vessel",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "2 millions",
+      "title": "Une usine à globules",
+      "p1": "Chaque seconde, votre corps produit environ 2 millions de globules rouges.",
+      "p2": "Dans la moelle rouge des grands os.",
+      "scene": "cross-section of a large long bone showing red spongy bone marrow inside, simple anatomical diagram style",
+      "image": "02.png"
+    },
+    {
+      "big": "120 jours",
+      "title": "Une vie courte",
+      "p1": "Un globule rouge vit environ 120 jours.",
+      "p2": "Puis il est remplacé.",
+      "scene": "an hourglass with tiny round red blood cells falling like sand",
+      "image": "03.png"
+    },
+    {
+      "big": "0 noyau",
+      "title": "Sans noyau",
+      "p1": "Le globule rouge mûr n'a pas de noyau.",
+      "p2": "Plus de place pour l'hémoglobine, qui transporte l'oxygène.",
+      "scene": "a single large biconcave disc-shaped red blood cell floating, close-up, smooth, with tiny oxygen bubbles around it",
+      "image": "04.png"
+    },
+    {
+      "big": "Rate",
+      "title": "Le grand recyclage",
+      "p1": "Les globules usés sont éliminés par la rate et le foie.",
+      "p2": "Au même rythme qu'ils sont produits.",
+      "scene": "a stylized human liver and spleen, simple anatomical organ shapes, with small red blood cells around them",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous avez déjà donné votre sang ?",
+    "text": "Dites-nous en commentaire !"
+  },
+  "caption": "Votre corps fabrique environ 2 millions de globules rouges chaque seconde 🩸\nChacun vit environ 120 jours avant d'être recyclé.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "corpshumain",
+    "sang",
+    "sante",
+    "science",
+    "apprendre"
+  ],
+  "tiktok_title": "Votre corps fabrique 2 millions de globules rouges par seconde",
+  "sources": [
+    "https://stanfordbloodcenter.org/how_long_do_red/",
+    "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Anatomy_and_Physiology_(Boundless)/16%3A_Cardiovascular_System_-_Blood/16.2%3A_Red_Blood_Cells/16.2C%3A_RBC_Life_Cycle"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que votre corps fabrique deux millions de globules rouges chaque seconde ?",
+      "sub": "Saviez-vous que votre corps fabrique 2 millions de globules rouges chaque seconde ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Ils naissent dans la moelle rouge de vos grands os.",
+      "image": "02.png"
+    },
+    {
+      "say": "Un globule rouge vit environ cent vingt jours.",
+      "sub": "Un globule rouge vit environ 120 jours.",
+      "image": "03.png",
+      "big": "120 jours"
+    },
+    {
+      "say": "Il n'a pas de noyau : plus de place pour l'hémoglobine, qui transporte l'oxygène.",
+      "image": "04.png"
+    },
+    {
+      "say": "Usés, ils sont recyclés par la rate et le foie, au même rythme qu'ils sont produits.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

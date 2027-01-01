@@ -1,0 +1,91 @@
+{
+  "pillar": "dimanche",
+  "slug": "2027-01-17-taureau-rouge",
+  "date": "2027-01-17",
+  "cover": {
+    "title": "« Le rouge rend les taureaux furieux »",
+    "subtitle": "Vrai ou faux ?",
+    "scene": "a big black bull standing calmly in a green meadow, side view",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "FAUX",
+      "title": "C'est le mouvement",
+      "p1": "Le taureau ne charge pas à cause du rouge.",
+      "p2": "C'est le mouvement du tissu qui l'attire.",
+      "scene": "a black bull in a meadow looking at a red cloth hanging perfectly still on a wooden fence",
+      "image": "02.png"
+    },
+    {
+      "big": "2 cônes",
+      "title": "Une vision à deux couleurs",
+      "p1": "Comme les autres bovins, il n'a que deux types de cônes.",
+      "p2": "Le rouge lui paraît plutôt gris jaunâtre.",
+      "scene": "a black bull in a meadow drawn only in muted yellow, grey and blue tones, no red at all",
+      "image": "03.png"
+    },
+    {
+      "big": "Test",
+      "title": "Des drapeaux immobiles",
+      "p1": "Lors d'un test filmé, des drapeaux immobiles rouges, bleus ou blancs ont été chargés pareil.",
+      "p2": "La couleur ne change rien.",
+      "scene": "three plain flags, one red, one blue, one white, hanging still on poles in a dirt enclosure, a black bull nearby",
+      "image": "04.png"
+    },
+    {
+      "big": "Rose",
+      "title": "La grande cape",
+      "p1": "La grande cape des toreros est rose d'un côté.",
+      "p2": "Le taureau la charge tout autant.",
+      "scene": "a large magenta and yellow cloth cape waving in the air with motion lines, abstract, no person",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous y croyiez ?",
+    "text": "Dites-le-nous en commentaire !"
+  },
+  "caption": "Non, le rouge ne rend pas les taureaux furieux 🐂\nC'est le mouvement du tissu qui les fait charger.\nVous y croyiez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "vraioufaux",
+    "ideerecue",
+    "taureau",
+    "animaux",
+    "apprendre"
+  ],
+  "tiktok_title": "Vrai ou faux : le rouge rend les taureaux furieux ?",
+  "sources": [
+    "https://www.livescience.com/33700-bulls-charge-red.html",
+    "https://www.wtamu.edu/~cbaird/sq/2012/12/12/what-is-it-about-red-that-makes-bulls-so-angry/"
+  ],
+  "voix": [
+    {
+      "say": "Vrai ou faux : le rouge rend les taureaux furieux ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Faux ! Ce qui fait charger un taureau, c'est le mouvement du tissu, pas sa couleur.",
+      "image": "02.png",
+      "big": "FAUX"
+    },
+    {
+      "say": "Comme tous les bovins, il ne voit pas le rouge comme nous : il lui paraît plutôt gris jaunâtre.",
+      "image": "03.png"
+    },
+    {
+      "say": "Lors d'un test filmé, des drapeaux immobiles rouges, bleus ou blancs ont été chargés de la même façon.",
+      "image": "04.png"
+    },
+    {
+      "say": "Et la grande cape des toreros, rose d'un côté, est chargée avec la même ardeur.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-11-colibri",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a small iridescent hummingbird hovering in front of a bright tropical flower. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 304579465
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a hummingbird hovering in front of a red tubular flower, drinking nectar with its long thin beak. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 237177330
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of a hummingbird in flight with blurred fast-beating wings and curved motion lines around them. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 32417124
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a hummingbird with a glowing red heart shape visible on its chest, hovering, simple background. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 879775431
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a tiny hummingbird perched on a thin twig next to a small pink flower bud, tropical leaves. Bold simple geometric shapes, limited palette of deep forest green, mint green and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 420612177
+    }
+  ]
+}

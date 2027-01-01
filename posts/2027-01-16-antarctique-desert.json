@@ -1,0 +1,97 @@
+{
+  "pillar": "samedi",
+  "slug": "2027-01-16-antarctique-desert",
+  "date": "2027-01-16",
+  "cover": {
+    "title": "Le plus grand désert du monde est glacé",
+    "subtitle": "Et ce n'est pas le Sahara",
+    "scene": "a vast flat white ice sheet of Antarctica under a pale blue sky, a few distant ice ridges",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "250 mm",
+      "title": "Une question de pluie",
+      "p1": "Un désert reçoit moins de 250 mm de précipitations par an.",
+      "p2": "Il n'a pas besoin d'être chaud.",
+      "scene": "a single small grey cloud dropping only three raindrops over a dry empty landscape",
+      "image": "02.png"
+    },
+    {
+      "big": "14 millions",
+      "title": "Un géant de glace",
+      "p1": "Le désert antarctique couvre environ 14 millions de km².",
+      "p2": "Le Sahara, environ 9 millions.",
+      "scene": "a globe seen from below showing a large white Antarctic continent surrounded by blue ocean",
+      "image": "03.png"
+    },
+    {
+      "big": "50 mm",
+      "title": "Presque rien ne tombe",
+      "p1": "Au centre du continent, il tombe parfois à peine 50 mm par an.",
+      "p2": "Surtout sous forme de neige.",
+      "scene": "a lonely small research station with a few huts on a flat icy plateau with light sparse snowfall",
+      "image": "04.png"
+    },
+    {
+      "big": "−89 °C",
+      "title": "Un froid extrême",
+      "p1": "Les températures y descendent jusqu'à −89 °C.",
+      "p2": "L'un des endroits les plus froids de la planète.",
+      "scene": "a thermometer with a very low blue level planted in deep snow on a windy icy plateau",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous auriez cité quel désert ?",
+    "text": "Soyez honnête en commentaire !"
+  },
+  "caption": "Le plus grand désert du monde n'est pas le Sahara, c'est l'Antarctique ❄️\nUn désert se définit par le manque de pluie, pas par la chaleur.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "monde",
+    "geographie",
+    "antarctique",
+    "desert",
+    "apprendre"
+  ],
+  "tiktok_title": "Le plus grand désert du monde n'est pas le Sahara",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/largest-desert-(cold)",
+    "https://www.discoverwildlife.com/environment/largest-desert-in-the-world"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous que le plus grand désert du monde n'est pas le Sahara ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Un désert, c'est une région qui reçoit moins de deux cent cinquante millimètres de précipitations par an, même s'il fait froid.",
+      "sub": "Un désert, c'est une région qui reçoit moins de 250 mm de précipitations par an, même s'il fait froid.",
+      "image": "02.png",
+      "big": "250 mm"
+    },
+    {
+      "say": "Le désert antarctique couvre environ quatorze millions de kilomètres carrés, contre neuf millions pour le Sahara.",
+      "sub": "Le désert antarctique couvre environ 14 millions de km², contre 9 millions pour le Sahara.",
+      "image": "03.png"
+    },
+    {
+      "say": "Au centre du continent, il tombe parfois à peine cinquante millimètres par an, surtout en neige.",
+      "sub": "Au centre du continent, il tombe parfois à peine 50 mm par an, surtout en neige.",
+      "image": "04.png",
+      "big": "50 mm"
+    },
+    {
+      "say": "Et le froid y est extrême : jusqu'à moins quatre-vingt-neuf degrés.",
+      "sub": "Et le froid y est extrême : jusqu'à −89 °C.",
+      "image": "05.png",
+      "big": "−89 °C"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

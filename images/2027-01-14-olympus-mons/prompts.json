@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-14-olympus-mons",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of a gigantic broad flat shield volcano with a wide summit crater on a rusty red Mars landscape, dark sky with small stars. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 528197319
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of a gigantic volcano on red Mars next to a tiny snowy Earth mountain for scale, side view. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 899688151
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of top view of a huge round shield volcano with a crater in the middle on the red surface of Mars, surrounded by cliffs. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 688008257
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of glowing orange lava flows piling up on the gentle slopes of a huge volcano on a red planet. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 169563618
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of cross-section of a red planet crust with a glowing magma plume rising straight up beneath one single giant volcano. Bold simple geometric shapes, limited palette of midnight navy blue, periwinkle blue, pale lavender and warm golden orange, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 850472820
+    }
+  ]
+}

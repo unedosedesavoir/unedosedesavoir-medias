@@ -1,0 +1,95 @@
+{
+  "pillar": "lundi",
+  "slug": "2027-01-11-colibri",
+  "date": "2027-01-11",
+  "cover": {
+    "title": "Le seul oiseau qui vole en marche arrière",
+    "subtitle": "Le colibri, un moteur miniature",
+    "scene": "a small iridescent hummingbird hovering in front of a bright tropical flower",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "Arrière",
+      "title": "Une vraie marche arrière",
+      "p1": "Les colibris sont les seuls oiseaux capables de voler vraiment en arrière.",
+      "p2": "Ils font aussi du surplace devant les fleurs.",
+      "scene": "a hummingbird hovering in front of a red tubular flower, drinking nectar with its long thin beak",
+      "image": "02.png"
+    },
+    {
+      "big": "80",
+      "title": "Des ailes ultra-rapides",
+      "p1": "Beaucoup d'espèces battent des ailes 50 à 80 fois par seconde.",
+      "p2": "D'où leur bourdonnement.",
+      "scene": "a hummingbird in flight with blurred fast-beating wings and curved motion lines around them",
+      "image": "03.png"
+    },
+    {
+      "big": "1 200",
+      "title": "Un cœur affolé",
+      "p1": "Son cœur peut dépasser 1 200 battements par minute.",
+      "p2": "La nuit, il ralentit en torpeur pour économiser son énergie.",
+      "scene": "a hummingbird with a glowing red heart shape visible on its chest, hovering, simple background",
+      "image": "04.png"
+    },
+    {
+      "big": "2 g",
+      "title": "Le plus petit oiseau",
+      "p1": "Le colibri d'Elena, à Cuba, mesure environ 5 cm.",
+      "p2": "Il pèse moins de 2 grammes.",
+      "scene": "a tiny hummingbird perched on a thin twig next to a small pink flower bud, tropical leaves",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Avez-vous déjà vu un colibri ?",
+    "text": "Racontez-nous où en commentaire !"
+  },
+  "caption": "Le colibri est le seul oiseau qui sait voler en marche arrière 🐦\nSon cœur peut dépasser 1 200 battements par minute.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "animaux",
+    "colibri",
+    "oiseaux",
+    "nature",
+    "science"
+  ],
+  "tiktok_title": "Le seul oiseau capable de voler en marche arrière",
+  "sources": [
+    "https://www.nationalgeographic.com/magazine/article/hummingbird-secrets-speed-worlds-smallest-bird",
+    "https://www.discoverwildlife.com/animal-facts/birds/facts-about-hummingbirds"
+  ],
+  "voix": [
+    {
+      "say": "Saviez-vous qu'un seul oiseau sait voler en marche arrière ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "Le colibri ! Il fait aussi du surplace devant les fleurs pour boire leur nectar.",
+      "image": "02.png"
+    },
+    {
+      "say": "Beaucoup d'espèces battent des ailes cinquante à quatre-vingts fois par seconde.",
+      "sub": "Beaucoup d'espèces battent des ailes 50 à 80 fois par seconde.",
+      "image": "03.png"
+    },
+    {
+      "say": "Son cœur peut dépasser mille deux cents battements par minute.",
+      "sub": "Son cœur peut dépasser 1 200 battements par minute.",
+      "image": "04.png",
+      "big": "1 200"
+    },
+    {
+      "say": "Le plus petit oiseau du monde est un colibri de Cuba : il pèse moins de deux grammes.",
+      "sub": "Le plus petit oiseau du monde est un colibri de Cuba : il pèse moins de 2 grammes.",
+      "image": "05.png",
+      "big": "2 g"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}

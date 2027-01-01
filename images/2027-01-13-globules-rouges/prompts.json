@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-13-globules-rouges",
+  "jobs": [
+    {
+      "file": "01-couverture.png",
+      "prompt": "Flat vector editorial illustration of many round red blood cells flowing through a wide blood vessel. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 880,
+      "seed": 910633484
+    },
+    {
+      "file": "02.png",
+      "prompt": "Flat vector editorial illustration of cross-section of a large long bone showing red spongy bone marrow inside, simple anatomical diagram style. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 390522901
+    },
+    {
+      "file": "03.png",
+      "prompt": "Flat vector editorial illustration of an hourglass with tiny round red blood cells falling like sand. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 185607299
+    },
+    {
+      "file": "04.png",
+      "prompt": "Flat vector editorial illustration of a single large biconcave disc-shaped red blood cell floating, close-up, smooth, with tiny oxygen bubbles around it. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 730140448
+    },
+    {
+      "file": "05.png",
+      "prompt": "Flat vector editorial illustration of a stylized human liver and spleen, simple anatomical organ shapes, with small red blood cells around them. Bold simple geometric shapes, limited palette of deep burgundy red, soft pink, coral and cream, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "width": 1088,
+      "height": 592,
+      "seed": 270068150
+    }
+  ]
+}

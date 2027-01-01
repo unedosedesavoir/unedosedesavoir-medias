@@ -1,0 +1,93 @@
+{
+  "pillar": "vendredi",
+  "slug": "2027-01-15-mot-ok",
+  "date": "2027-01-15",
+  "cover": {
+    "title": "D'où vient le mot « OK » ?",
+    "subtitle": "D'une blague de journaliste, en 1839",
+    "scene": "a vintage 19th century wooden writing desk with a feather quill, an inkwell and blank paper sheets, window with harbor and sailing ships",
+    "image": "01-couverture.png"
+  },
+  "slides": [
+    {
+      "big": "1839",
+      "title": "Une blague imprimée",
+      "p1": "Le 23 mars 1839, un journal de Boston imprime « o.k. ».",
+      "p2": "Pour se moquer d'un journal rival.",
+      "scene": "a vintage 19th century hand printing press in a wooden workshop with blank paper sheets",
+      "image": "02.png"
+    },
+    {
+      "big": "Oll korrect",
+      "title": "Une faute volontaire",
+      "p1": "OK abrège « oll korrect », pour « all correct ».",
+      "p2": "La mode était aux sigles farfelus.",
+      "scene": "a feather quill pen writing on blank paper with playful ink splashes and swirls",
+      "image": "03.png"
+    },
+    {
+      "big": "1840",
+      "title": "Un slogan politique",
+      "p1": "En 1840, les partisans du président Van Buren, surnommé « Old Kinderhook », adoptent le sigle.",
+      "p2": "Le mot se répand.",
+      "scene": "a 19th century political rally with striped flags and blank banners, small generic silhouettes of a crowd, no faces",
+      "image": "04.png"
+    },
+    {
+      "big": "Années 1960",
+      "title": "Une énigme résolue",
+      "p1": "Le linguiste Allen Walker Read retrouve cette origine dans les années 1960.",
+      "p2": "Aujourd'hui, « OK » se dit presque partout.",
+      "scene": "an old library with stacks of books and a magnifying glass lying on an open blank book",
+      "image": "05.png"
+    }
+  ],
+  "cta": {
+    "title": "Vous dites plutôt « OK » ou « d'accord » ?",
+    "text": "Répondez en commentaire !"
+  },
+  "caption": "« OK » est né d'une blague de journaliste, à Boston en 1839 👌\nIl voulait dire « oll korrect »… une faute volontaire.\nVous le saviez ?",
+  "hashtags": [
+    "culturegenerale",
+    "lesaviezvous",
+    "etymologie",
+    "motsfrancais",
+    "langue",
+    "histoire",
+    "apprendre"
+  ],
+  "tiktok_title": "D'où vient le mot « OK » ? D'une blague de 1839",
+  "sources": [
+    "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay",
+    "https://www.history.com/articles/the-birth-of-ok-175-years-ago"
+  ],
+  "voix": [
+    {
+      "say": "D'où vient le mot OK ?",
+      "image": "01-couverture.png"
+    },
+    {
+      "say": "D'une blague imprimée en mille huit cent trente-neuf dans un journal de Boston.",
+      "sub": "D'une blague imprimée en 1839 dans un journal de Boston.",
+      "image": "02.png",
+      "big": "1839"
+    },
+    {
+      "say": "OK abrégeait « oll korrect », une façon volontairement fautive d'écrire « tout est correct » en anglais.",
+      "image": "03.png"
+    },
+    {
+      "say": "L'année suivante, une campagne présidentielle américaine en fait un slogan, et le mot se répand.",
+      "image": "04.png"
+    },
+    {
+      "say": "Il a fallu attendre les années soixante pour qu'un linguiste retrouve cette origine.",
+      "sub": "Il a fallu attendre les années 1960 pour qu'un linguiste retrouve cette origine.",
+      "image": "05.png"
+    },
+    {
+      "say": "Abonnez-vous pour votre dose de savoir quotidienne.",
+      "image": "01-couverture.png"
+    }
+  ]
+}
