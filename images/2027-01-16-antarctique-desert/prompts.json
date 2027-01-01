@@ -3,10 +3,10 @@
   "jobs": [
     {
       "file": "01-couverture.png",
-      "prompt": "Flat vector editorial illustration of a vast flat white snowy ice plateau stretching to the horizon under a pale blue sky, a few small ice ridges and a low sun, dominated by white and pale blue. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of an endless flat white polar ice sheet under a pale blue sky with a low pale sun on the horizon, only ice and snow, no trees, no plants, no animals. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 880,
-      "seed": 4421
+      "seed": 5521
     },
     {
       "file": "02.png",
