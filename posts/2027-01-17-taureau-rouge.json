@@ -5,8 +5,9 @@
   "cover": {
     "title": "« Le rouge rend les taureaux furieux »",
     "subtitle": "Vrai ou faux ?",
-    "scene": "a big black bull standing calmly in a green meadow, side view",
-    "image": "01-couverture.png"
+    "scene": "a big muscular black bull with two curved white horns standing calmly in a green meadow, side view, all black body",
+    "image": "01-couverture.png",
+    "seed": 4431
   },
   "slides": [
     {
@@ -22,8 +23,9 @@
       "title": "Une vision à deux couleurs",
       "p1": "Comme les autres bovins, il n'a que deux types de cônes.",
       "p2": "Le rouge lui paraît plutôt gris jaunâtre.",
-      "scene": "a black bull in a meadow drawn only in muted yellow, grey and blue tones, no red at all",
-      "image": "03.png"
+      "scene": "a muscular black bull with curved horns standing in a meadow, the whole scene painted only in muted yellow, grey and blue tones, no red, no pink",
+      "image": "03.png",
+      "seed": 4432
     },
     {
       "big": "Test",

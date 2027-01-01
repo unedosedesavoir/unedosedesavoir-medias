@@ -5,8 +5,9 @@
   "cover": {
     "title": "Le plus grand désert du monde est glacé",
     "subtitle": "Et ce n'est pas le Sahara",
-    "scene": "a vast flat white ice sheet of Antarctica under a pale blue sky, a few distant ice ridges",
-    "image": "01-couverture.png"
+    "scene": "a vast flat white snowy ice plateau stretching to the horizon under a pale blue sky, a few small ice ridges and a low sun, dominated by white and pale blue",
+    "image": "01-couverture.png",
+    "seed": 4421
   },
   "slides": [
     {
@@ -22,16 +23,18 @@
       "title": "Un géant de glace",
       "p1": "Le désert antarctique couvre environ 14 millions de km².",
       "p2": "Le Sahara, environ 9 millions.",
-      "scene": "a globe seen from below showing a large white Antarctic continent surrounded by blue ocean",
-      "image": "03.png"
+      "scene": "planet Earth seen from directly below the South Pole, showing the large white continent of Antarctica in the center surrounded by blue ocean",
+      "image": "03.png",
+      "seed": 4422
     },
     {
       "big": "50 mm",
       "title": "Presque rien ne tombe",
       "p1": "Au centre du continent, il tombe parfois à peine 50 mm par an.",
       "p2": "Surtout sous forme de neige.",
-      "scene": "a lonely small research station with a few huts on a flat icy plateau with light sparse snowfall",
-      "image": "04.png"
+      "scene": "a lonely small research station of a few huts on a flat white snow-covered icy plateau, pale blue sky, light sparse snowfall, white snow dominant",
+      "image": "04.png",
+      "seed": 4423
     },
     {
       "big": "−89 °C",

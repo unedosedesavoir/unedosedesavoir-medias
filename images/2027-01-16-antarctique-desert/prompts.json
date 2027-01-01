@@ -3,10 +3,10 @@
   "jobs": [
     {
       "file": "01-couverture.png",
-      "prompt": "Flat vector editorial illustration of a vast flat white ice sheet of Antarctica under a pale blue sky, a few distant ice ridges. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of a vast flat white snowy ice plateau stretching to the horizon under a pale blue sky, a few small ice ridges and a low sun, dominated by white and pale blue. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Main subject large in the upper and middle part of the frame, plain simple ground in the bottom quarter. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 880,
-      "seed": 940519156
+      "seed": 4421
     },
     {
       "file": "02.png",
@@ -17,17 +17,17 @@
     },
     {
       "file": "03.png",
-      "prompt": "Flat vector editorial illustration of a globe seen from below showing a large white Antarctic continent surrounded by blue ocean. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of planet Earth seen from directly below the South Pole, showing the large white continent of Antarctica in the center surrounded by blue ocean. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 592,
-      "seed": 680500096
+      "seed": 4422
     },
     {
       "file": "04.png",
-      "prompt": "Flat vector editorial illustration of a lonely small research station with a few huts on a flat icy plateau with light sparse snowfall. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
+      "prompt": "Flat vector editorial illustration of a lonely small research station of a few huts on a flat white snow-covered icy plateau, pale blue sky, light sparse snowfall, white snow dominant. Bold simple geometric shapes, limited palette of golden yellow, warm ochre, charcoal black and tropical green, subtle grain texture, clean modern poster style. Wide landscape composition, subject centered, simple uncluttered background. Full-bleed artwork filling the whole frame edge to edge, no border, no frame, no card. No text, no letters, no words, no logo.",
       "width": 1088,
       "height": 592,
-      "seed": 161522211
+      "seed": 4423
     },
     {
       "file": "05.png",

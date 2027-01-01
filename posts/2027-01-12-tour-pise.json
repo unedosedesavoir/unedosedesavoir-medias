@@ -5,8 +5,9 @@
   "cover": {
     "title": "La tour de Pise penchait dès le chantier",
     "subtitle": "Et on l'a redressée… un peu",
-    "scene": "a white marble cylindrical bell tower with rows of arched colonnades leaning noticeably to one side, blue sky, green lawn",
-    "image": "01-couverture.png"
+    "scene": "the famous leaning bell tower of Pisa: a tall white marble cylindrical tower with eight stacked rings of small arched columns, clearly tilted about five degrees to the right, standing alone on a green lawn under a blue sky",
+    "image": "01-couverture.png",
+    "seed": 4411
   },
   "slides": [
     {
@@ -14,16 +15,18 @@
       "title": "Un sol trop mou",
       "p1": "Le chantier débute en 1173 sur un sol d'argile et de sable.",
       "p2": "Quelques années plus tard, la tour penche déjà.",
-      "scene": "cross-section of soft layered clay and sand ground under an unfinished short stone tower that tilts to one side",
-      "image": "02.png"
+      "scene": "a tall slender white cylindrical stone tower with small arches, clearly tilted to one side, its base sinking into visible soft brown clay and sand layers shown in cross-section below the ground",
+      "image": "02.png",
+      "seed": 4412
     },
     {
       "big": "2 siècles",
       "title": "Un chantier interminable",
       "p1": "Guerres et interruptions : il faut près de deux siècles pour l'achever.",
       "p2": "Ces pauses ont laissé le sol se tasser.",
-      "scene": "an unfinished medieval white stone tower surrounded by wooden scaffolding and a wooden crane, no people",
-      "image": "03.png"
+      "scene": "a half-built tall white cylindrical medieval tower with rings of small arches, clearly leaning to one side, surrounded by wooden scaffolding and a wooden treadwheel crane, no people",
+      "image": "03.png",
+      "seed": 4413
     },
     {
       "big": "5,5°",
